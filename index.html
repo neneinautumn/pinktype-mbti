@@ -1,0 +1,2011 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PinkType - คู่มือ MBTI 16 ไทป์ Golden Pair ตัวอักษร &amp; Cognitive Functions</title>
+    <style>
+        :root {
+            --bg-grad: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 50%, #fff1f2 100%);
+            --surface: #ffffff;
+            --surface-soft: #fdf2f8;
+            --surface-card: #fffafc;
+            --border: #fbcfe8;
+            --border-strong: #f472b6;
+            --border-mid: #f9a8d4;
+            --text-main: #1e293b;
+            --heading: #500724;
+            --nav-text: #831843;
+            --muted: #64748b;
+            --accent: #db2777;
+            --accent-dark: #be185d;
+            --accent-mid: #9d174d;
+            --accent-btn-grad: linear-gradient(90deg, #db2777, #f43f5e);
+            --bar-grad: linear-gradient(90deg, #ec4899, #f43f5e);
+            --badge-bg: #fce7f3;
+            --chip-hover: #fbcfe8;
+            --banner-bg: linear-gradient(90deg, #fff1f2, #fdf2f8);
+            --banner-border: #f43f5e;
+            --gp-bg: #e11d48;
+            --gp-hover: #be123c;
+            --shadow: 0 6px 20px rgba(219, 39, 119, 0.08);
+            --nav-shadow: 0 1px 4px rgba(219, 39, 119, 0.08);
+            --active-shadow: 0 4px 10px rgba(219, 39, 119, 0.25);
+        }
+
+        body[data-theme="bw"] {
+            --bg-grad: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 50%, #e2e8f0 100%);
+            --surface: #ffffff;
+            --surface-soft: #f8fafc;
+            --surface-card: #fafafa;
+            --border: #cbd5e1;
+            --border-strong: #64748b;
+            --border-mid: #94a3b8;
+            --text-main: #0f172a;
+            --heading: #090d16;
+            --nav-text: #1e293b;
+            --muted: #475569;
+            --accent: #111827;
+            --accent-dark: #000000;
+            --accent-mid: #334155;
+            --accent-btn-grad: linear-gradient(90deg, #111827, #374151);
+            --bar-grad: linear-gradient(90deg, #111827, #4b5563);
+            --badge-bg: #e2e8f0;
+            --chip-hover: #cbd5e1;
+            --banner-bg: linear-gradient(90deg, #f1f5f9, #e2e8f0);
+            --banner-border: #111827;
+            --gp-bg: #111827;
+            --gp-hover: #000000;
+            --shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+            --nav-shadow: 0 1px 4px rgba(15, 23, 42, 0.08);
+            --active-shadow: 0 4px 10px rgba(15, 23, 42, 0.25);
+        }
+
+        body[data-theme="blue"] {
+            --bg-grad: linear-gradient(135deg, #eff6ff 0%, #dbeafe 50%, #e0f2fe 100%);
+            --surface: #ffffff;
+            --surface-soft: #eff6ff;
+            --surface-card: #f8fbff;
+            --border: #bfdbfe;
+            --border-strong: #60a5fa;
+            --border-mid: #93c5fd;
+            --text-main: #1e293b;
+            --heading: #172554;
+            --nav-text: #1e3a8a;
+            --muted: #64748b;
+            --accent: #2563eb;
+            --accent-dark: #1d4ed8;
+            --accent-mid: #1e40af;
+            --accent-btn-grad: linear-gradient(90deg, #2563eb, #0284c7);
+            --bar-grad: linear-gradient(90deg, #3b82f6, #0ea5e9);
+            --badge-bg: #dbeafe;
+            --chip-hover: #bfdbfe;
+            --banner-bg: linear-gradient(90deg, #e0f2fe, #eff6ff);
+            --banner-border: #2563eb;
+            --gp-bg: #1d4ed8;
+            --gp-hover: #1e40af;
+            --shadow: 0 6px 20px rgba(37, 99, 235, 0.08);
+            --nav-shadow: 0 1px 4px rgba(37, 99, 235, 0.08);
+            --active-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+        }
+
+        body[data-theme="purple"] {
+            --bg-grad: linear-gradient(135deg, #faf5ff 0%, #f3e8ff 50%, #ede9fe 100%);
+            --surface: #ffffff;
+            --surface-soft: #faf5ff;
+            --surface-card: #fcfaff;
+            --border: #e9d5ff;
+            --border-strong: #c084fc;
+            --border-mid: #d8b4fe;
+            --text-main: #1e293b;
+            --heading: #3b0764;
+            --nav-text: #581c87;
+            --muted: #64748b;
+            --accent: #9333ea;
+            --accent-dark: #7e22ce;
+            --accent-mid: #6b21a8;
+            --accent-btn-grad: linear-gradient(90deg, #9333ea, #a855f7);
+            --bar-grad: linear-gradient(90deg, #a855f7, #8b5cf6);
+            --badge-bg: #f3e8ff;
+            --chip-hover: #e9d5ff;
+            --banner-bg: linear-gradient(90deg, #f3e8ff, #faf5ff);
+            --banner-border: #9333ea;
+            --gp-bg: #7e22ce;
+            --gp-hover: #6b21a8;
+            --shadow: 0 6px 20px rgba(147, 51, 234, 0.08);
+            --nav-shadow: 0 1px 4px rgba(147, 51, 234, 0.08);
+            --active-shadow: 0 4px 10px rgba(147, 51, 234, 0.25);
+        }
+
+        body[data-theme="green"] {
+            --bg-grad: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 50%, #ecfdf5 100%);
+            --surface: #ffffff;
+            --surface-soft: #f0fdf4;
+            --surface-card: #f7fef9;
+            --border: #bbf7d0;
+            --border-strong: #4ade80;
+            --border-mid: #86efac;
+            --text-main: #1e293b;
+            --heading: #052e16;
+            --nav-text: #14532d;
+            --muted: #64748b;
+            --accent: #16a34a;
+            --accent-dark: #15803d;
+            --accent-mid: #166534;
+            --accent-btn-grad: linear-gradient(90deg, #16a34a, #059669);
+            --bar-grad: linear-gradient(90deg, #22c55e, #10b981);
+            --badge-bg: #dcfce7;
+            --chip-hover: #bbf7d0;
+            --banner-bg: linear-gradient(90deg, #ecfdf5, #f0fdf4);
+            --banner-border: #16a34a;
+            --gp-bg: #15803d;
+            --gp-hover: #166534;
+            --shadow: 0 6px 20px rgba(22, 163, 74, 0.08);
+            --nav-shadow: 0 1px 4px rgba(22, 163, 74, 0.08);
+            --active-shadow: 0 4px 10px rgba(22, 163, 74, 0.25);
+        }
+
+        body[data-theme="yellow"] {
+            --bg-grad: linear-gradient(135deg, #fefce8 0%, #fef9c3 50%, #fffbeb 100%);
+            --surface: #ffffff;
+            --surface-soft: #fefce8;
+            --surface-card: #fffdf5;
+            --border: #fef08a;
+            --border-strong: #facc15;
+            --border-mid: #fde047;
+            --text-main: #1e293b;
+            --heading: #422006;
+            --nav-text: #713f12;
+            --muted: #64748b;
+            --accent: #ca8a04;
+            --accent-dark: #a16207;
+            --accent-mid: #854d0e;
+            --accent-btn-grad: linear-gradient(90deg, #eab308, #d97706);
+            --bar-grad: linear-gradient(90deg, #facc15, #f59e0b);
+            --badge-bg: #fef9c3;
+            --chip-hover: #fef08a;
+            --banner-bg: linear-gradient(90deg, #fffbeb, #fefce8);
+            --banner-border: #ca8a04;
+            --gp-bg: #a16207;
+            --gp-hover: #854d0e;
+            --shadow: 0 6px 20px rgba(202, 138, 4, 0.08);
+            --nav-shadow: 0 1px 4px rgba(202, 138, 4, 0.08);
+            --active-shadow: 0 4px 10px rgba(202, 138, 4, 0.25);
+        }
+
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+            background: var(--bg-grad);
+            color: var(--text-main);
+            min-height: 100vh;
+            transition: background 0.25s ease, color 0.2s ease;
+        }
+        button, select, input, label { cursor: pointer; font-family: inherit; }
+        .hidden { display: none !important; }
+
+        /* First-step color chooser modal */
+        .welcome-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 200;
+            background: rgba(15, 23, 42, 0.55);
+            backdrop-filter: blur(4px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+        }
+        .welcome-modal {
+            width: 100%;
+            max-width: 540px;
+            background: var(--surface);
+            border: 2px solid var(--border-strong);
+            border-radius: 24px;
+            padding: 24px;
+            box-shadow: 0 20px 50px rgba(15, 23, 42, 0.25);
+        }
+        .theme-choice-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin: 16px 0 20px;
+        }
+        @media (max-width: 480px) {
+            .theme-choice-grid { grid-template-columns: 1fr; }
+        }
+        .theme-choice-btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 14px;
+            border-radius: 16px;
+            border: 2px solid var(--border);
+            background: var(--surface-card);
+            color: var(--heading);
+            font-weight: 700;
+            font-size: 14px;
+            text-align: left;
+            transition: 0.15s ease;
+        }
+        .theme-choice-btn:hover {
+            border-color: var(--accent);
+            background: var(--surface-soft);
+        }
+        .theme-choice-btn.selected {
+            border-color: var(--accent);
+            background: var(--badge-bg);
+            box-shadow: var(--active-shadow);
+        }
+        .swatch-pair {
+            display: inline-flex;
+            width: 28px;
+            height: 28px;
+            border-radius: 999px;
+            overflow: hidden;
+            border: 1px solid rgba(15, 23, 42, 0.2);
+            flex-shrink: 0;
+        }
+        .swatch-half { flex: 1; height: 100%; }
+
+        .navbar {
+            position: sticky; top: 0; z-index: 50;
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+            box-shadow: var(--nav-shadow);
+        }
+        .nav-inner {
+            max-width: 980px; margin: 0 auto; padding: 0 16px; min-height: 60px;
+            display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+        }
+        .brand { font-size: 22px; font-weight: 800; color: var(--accent); }
+        .nav-links { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+        .nav-btn {
+            background: transparent; border: none; border-bottom: 3px solid transparent;
+            padding: 14px 8px; font-size: 14px; font-weight: 500; color: var(--nav-text);
+        }
+        .nav-btn.active { color: var(--accent-dark); font-weight: 700; border-bottom-color: var(--accent); }
+        .theme-mini-btn {
+            background: var(--surface-soft);
+            border: 1px solid var(--border-strong);
+            color: var(--accent-dark);
+            border-radius: 999px;
+            padding: 6px 12px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+        .theme-mini-btn:hover { background: var(--badge-bg); }
+
+        .container { max-width: 940px; margin: 0 auto; padding: 24px 16px 56px; }
+        .card {
+            background: var(--surface); border: 1px solid var(--border); border-radius: 24px;
+            padding: 24px; box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+        .badge {
+            display: inline-block; background: var(--badge-bg); color: var(--accent-dark);
+            font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 999px;
+        }
+        h1 { margin: 10px 0 6px; font-size: 26px; color: var(--heading); }
+        h2 { margin: 0 0 8px; font-size: 20px; color: var(--heading); }
+        h3 { margin: 0 0 8px; font-size: 16px; color: var(--heading); }
+        p { margin: 0 0 10px; line-height: 1.7; }
+        .muted { color: var(--muted); font-size: 14px; }
+
+        .picker-grid {
+            display: grid;
+            grid-template-columns: repeat(8, 1fr);
+            gap: 8px;
+            margin: 16px 0 20px;
+        }
+        @media (max-width: 720px) {
+            .picker-grid { grid-template-columns: repeat(4, 1fr); }
+        }
+        .type-btn {
+            padding: 10px 6px;
+            border-radius: 14px;
+            border: 1px solid var(--border-strong);
+            background: var(--surface-card);
+            color: var(--nav-text);
+            font-weight: 800;
+            font-size: 14px;
+            transition: 0.15s ease;
+        }
+        .type-btn:hover { background: var(--badge-bg); }
+        .type-btn.active {
+            background: var(--accent-btn-grad);
+            color: #ffffff;
+            border-color: var(--accent);
+            box-shadow: var(--active-shadow);
+        }
+
+        .detail-box {
+            background: var(--surface-soft);
+            border: 1px solid var(--border-mid);
+            border-radius: 20px;
+            padding: 20px;
+        }
+        .big-code { font-size: 38px; font-weight: 800; color: var(--accent); }
+        .big-name { font-size: 19px; font-weight: 700; color: var(--heading); margin-left: 8px; }
+        .sub-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 16px;
+            margin-top: 14px;
+        }
+        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+        .info-panel {
+            background: var(--surface-card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 14px;
+        }
+        .golden-banner {
+            background: var(--banner-bg);
+            border: 1px solid var(--banner-border);
+            border-radius: 16px;
+            padding: 14px 16px;
+            margin-top: 14px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .gp-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--gp-bg);
+            color: #ffffff;
+            border: none;
+            border-radius: 999px;
+            padding: 6px 14px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+        .gp-chip:hover { background: var(--gp-hover); }
+        .fn-link-chip {
+            display: inline-block;
+            background: var(--badge-bg);
+            color: var(--accent-dark);
+            border: 1px solid var(--border-mid);
+            border-radius: 999px;
+            padding: 3px 10px;
+            font-size: 12px;
+            font-weight: 700;
+            margin: 2px;
+        }
+        .fn-link-chip:hover { background: var(--chip-hover); }
+
+        .compat-card {
+            background: var(--surface-card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 12px;
+        }
+        .compat-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 6px; }
+        .pill { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+        .pill-high { background: var(--gp-bg); color: #ffffff; }
+        .pill-med { background: var(--badge-bg); color: var(--nav-text); }
+        .pill-low { background: #e2e8f0; color: #334155; }
+        .bar-track { flex: 1; height: 8px; background: var(--badge-bg); border-radius: 999px; overflow: hidden; }
+        .bar-fill { height: 100%; background: var(--bar-grad); border-radius: 999px; }
+
+        .candidate-card {
+            background: var(--surface-card);
+            border: 1px solid var(--border-strong);
+            border-radius: 14px;
+            padding: 12px;
+        }
+        .candidate-rank {
+            display: inline-block;
+            background: var(--badge-bg);
+            color: var(--accent-dark);
+            font-size: 11px;
+            font-weight: 800;
+            padding: 2px 8px;
+            border-radius: 999px;
+            margin-bottom: 6px;
+        }
+
+        .guide-card {
+            background: var(--surface-card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 18px;
+            margin-bottom: 14px;
+        }
+        .guide-tag {
+            display: inline-block;
+            background: var(--accent);
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: 800;
+            padding: 4px 12px;
+            border-radius: 10px;
+            margin-bottom: 8px;
+        }
+        .jump-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin: 12px 0 18px;
+        }
+        .jump-btn {
+            background: var(--surface-soft);
+            border: 1px solid var(--border-strong);
+            color: var(--accent-mid);
+            border-radius: 999px;
+            padding: 5px 12px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+        .jump-btn:hover { background: var(--badge-bg); }
+
+        .control-box {
+            background: var(--surface-soft); border: 1px solid var(--border-mid);
+            border-radius: 18px; padding: 16px; margin-bottom: 20px;
+        }
+        .field-label { display: block; font-size: 14px; font-weight: 700; color: var(--nav-text); margin-bottom: 8px; }
+        .mode-group { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+        .mode-btn {
+            padding: 10px 12px; border-radius: 12px; font-size: 13px; font-weight: 700;
+            border: 1px solid var(--border-strong); background: var(--surface); color: var(--accent-dark);
+        }
+        .mode-btn.active { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+        .select-input, .num-input {
+            padding: 10px 12px; border-radius: 12px; border: 1px solid var(--border-strong);
+            background: var(--surface); color: var(--heading); font-size: 14px; font-weight: 600;
+        }
+        .select-input { flex: 1; }
+        .num-input { width: 90px; text-align: center; }
+        .status-bar {
+            margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border);
+            font-size: 12px; color: var(--accent-mid); font-weight: 600;
+            display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+        }
+        .reshuffle-btn {
+            background: var(--surface); border: 1px solid var(--accent); color: var(--accent-dark);
+            border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700;
+        }
+        .reshuffle-btn:hover { background: var(--badge-bg); }
+        .q-list { display: flex; flex-direction: column; gap: 12px; }
+        .q-card { background: var(--surface-card); border: 1px solid var(--border); border-radius: 16px; padding: 16px; }
+        .q-text { font-weight: 600; color: var(--heading); margin-bottom: 12px; font-size: 15px; }
+        .scale-row { display: flex; align-items: center; justify-content: space-between; max-width: 440px; margin: 0 auto; gap: 8px; }
+        .scale-hint { font-size: 12px; color: var(--accent-mid); }
+        .radios { display: flex; gap: 14px; }
+        .radio-item { display: flex; flex-direction: column; align-items: center; font-size: 12px; color: var(--nav-text); }
+        .radio-item input { width: 16px; height: 16px; accent-color: var(--accent); margin-bottom: 4px; }
+        .opt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px; }
+        .opt-card {
+            display: flex; align-items: flex-start; gap: 8px; background: var(--surface);
+            border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; font-size: 13px; color: #334155;
+        }
+        .opt-card input { margin-top: 2px; accent-color: var(--accent); flex-shrink: 0; }
+        .submit-btn {
+            width: 100%; margin-top: 20px; padding: 14px 20px; border: none; border-radius: 16px;
+            background: var(--accent-btn-grad); color: #ffffff; font-size: 16px; font-weight: 700;
+        }
+        .result-box {
+            margin-top: 28px; background: var(--surface-soft); border: 1px solid var(--border-strong); border-radius: 20px; padding: 20px;
+        }
+        .bar-row { display: flex; align-items: center; gap: 10px; font-size: 12px; margin-bottom: 8px; }
+        .bar-fn { width: 32px; font-weight: 800; color: var(--accent-dark); }
+        .bar-val { width: 52px; text-align: right; color: #475569; font-weight: 600; }
+    </style>
+</head>
+<body data-theme="pink">
+    <!-- First-step Web Color Chooser -->
+    <div class="welcome-overlay" id="theme-welcome-modal">
+        <div class="welcome-modal">
+            <span class="badge">Step 1 • เลือกสีธีมของเว็บไซต์</span>
+            <h2 style="margin-top:10px;">ยินดีต้อนรับ! เลือกสีเว็บที่คุณต้องการก่อนเริ่มใช้งาน</h2>
+            <p class="muted" style="font-size:13px;">เลือกโทนสีที่ชอบได้เลย แล้วกดยืนยันเพื่อเข้าสู่หน้าเว็บ (เปลี่ยนสีใหม่ได้ทุกเมื่อจากปุ่มบนแถบเมนู)</p>
+
+            <div class="theme-choice-grid" id="theme-choice-grid">
+                <button type="button" class="theme-choice-btn selected" data-theme-choice="pink" onclick="window.PinkApp.previewTheme('pink')">
+                    <span class="swatch-pair"><span class="swatch-half" style="background:#fce7f3;"></span><span class="swatch-half" style="background:#db2777;"></span></span>
+                    <span>Pink (ชมพู)</span>
+                </button>
+                <button type="button" class="theme-choice-btn" data-theme-choice="bw" onclick="window.PinkApp.previewTheme('bw')">
+                    <span class="swatch-pair"><span class="swatch-half" style="background:#ffffff;"></span><span class="swatch-half" style="background:#111827;"></span></span>
+                    <span>Black &amp; White (ขาว-ดำ)</span>
+                </button>
+                <button type="button" class="theme-choice-btn" data-theme-choice="blue" onclick="window.PinkApp.previewTheme('blue')">
+                    <span class="swatch-pair"><span class="swatch-half" style="background:#dbeafe;"></span><span class="swatch-half" style="background:#2563eb;"></span></span>
+                    <span>Blue (ฟ้า-น้ำเงิน)</span>
+                </button>
+                <button type="button" class="theme-choice-btn" data-theme-choice="purple" onclick="window.PinkApp.previewTheme('purple')">
+                    <span class="swatch-pair"><span class="swatch-half" style="background:#f3e8ff;"></span><span class="swatch-half" style="background:#9333ea;"></span></span>
+                    <span>Purple (ม่วง)</span>
+                </button>
+                <button type="button" class="theme-choice-btn" data-theme-choice="green" onclick="window.PinkApp.previewTheme('green')">
+                    <span class="swatch-pair"><span class="swatch-half" style="background:#dcfce7;"></span><span class="swatch-half" style="background:#16a34a;"></span></span>
+                    <span>Green (เขียว)</span>
+                </button>
+                <button type="button" class="theme-choice-btn" data-theme-choice="yellow" onclick="window.PinkApp.previewTheme('yellow')">
+                    <span class="swatch-pair"><span class="swatch-half" style="background:#fef9c3;"></span><span class="swatch-half" style="background:#ca8a04;"></span></span>
+                    <span>Yellow (เหลือง)</span>
+                </button>
+            </div>
+
+            <button type="button" class="submit-btn" style="margin-top:0;" onclick="window.PinkApp.confirmThemeAndEnter()">เข้าสู่เว็บไซต์ด้วยสีที่เลือก</button>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <span class="brand">PinkType</span>
+            <div class="nav-links">
+                <button type="button" class="nav-btn active" id="nav-explore" onclick="window.PinkApp.switchTab('explore')">เลือกอ่าน MBTI 16 ไทป์</button>
+                <button type="button" class="nav-btn" id="nav-theory" onclick="window.PinkApp.switchTab('theory')">คู่มือตัวอักษร &amp; Cognitive Functions</button>
+                <button type="button" class="nav-btn" id="nav-test" onclick="window.PinkApp.switchTab('test')">ทำแบบทดสอบ MBTI</button>
+                <button type="button" class="theme-mini-btn" id="nav-theme-btn" onclick="window.PinkApp.openThemeModal()">เปลี่ยนสีเว็บ: Pink</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="sec-explore">
+            <div class="card">
+                <span class="badge">Instant 16 Types Reader • ไม่ต้องทำแบบทดสอบ</span>
+                <h1>เลือก MBTI ที่อยากรู้ กดแล้วอ่านได้ทันที</h1>
+                <p class="muted">คลิกเลือกไทป์ที่สนใจด้านล่างเพื่ออ่านนิสัยแบบเจาะลึก Golden Pair บทบาทในซีรีส์ อาชีพแนะนำ จุดแข็ง ข้อควรระวัง และเปอร์เซ็นต์ความเข้ากัน</p>
+
+                <div class="picker-grid" id="type-picker-grid"></div>
+
+                <div class="detail-box" id="explorer-detail">
+                    <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:8px;">
+                        <div>
+                            <span class="big-code" id="exp-code">INTJ</span>
+                            <span class="big-name" id="exp-name">นักออกแบบ (The Architect)</span>
+                        </div>
+                        <div id="exp-stack-links"></div>
+                    </div>
+
+                    <div class="golden-banner">
+                        <div>
+                            <strong style="color:var(--accent-dark); font-size:14px; display:block;">Golden Pair (คู่แท้ที่เคมีลงตัวที่สุด):</strong>
+                            <span style="font-size:12px; color:var(--nav-text);">คลิกที่ชื่อไทป์ด้านขวาเพื่อเปิดอ่านนิสัยของคู่ Golden Pair ได้ทันที</span>
+                        </div>
+                        <div id="exp-golden-buttons" style="display:flex; gap:8px; flex-wrap:wrap;"></div>
+                    </div>
+
+                    <div class="sub-card">
+                        <h3>ภาพรวมนิสัยและวิธีคิดเชิงลึก</h3>
+                        <p id="exp-long-desc" style="font-size:14px; color:#334155; margin:0;"></p>
+                    </div>
+
+                    <div class="grid-2" style="margin-top:14px;">
+                        <div class="info-panel">
+                            <strong style="color:var(--accent-dark); display:block; margin-bottom:6px;">ถ้าอยู่ในซีรีส์จะเป็นบทบาทไหน</strong>
+                            <p id="exp-series-role" style="font-size:13px; color:#334155; margin:0;"></p>
+                        </div>
+                        <div class="info-panel">
+                            <strong style="color:var(--accent-mid); display:block; margin-bottom:6px;">อาชีพที่แนะนำ</strong>
+                            <p id="exp-careers" style="font-size:13px; color:#334155; margin:0;"></p>
+                        </div>
+                    </div>
+
+                    <div class="grid-2" style="margin-top:14px;">
+                        <div class="info-panel">
+                            <strong style="color:var(--accent-dark); display:block; margin-bottom:6px;">จุดแข็ง &amp; เสน่ห์เด่นชัด</strong>
+                            <p id="exp-strengths" style="font-size:13px; color:#334155; margin:0;"></p>
+                        </div>
+                        <div class="info-panel">
+                            <strong style="color:var(--gp-bg); display:block; margin-bottom:6px;">มุมมองความสัมพันธ์ &amp; ข้อควรระวัง</strong>
+                            <p id="exp-caution" style="font-size:13px; color:#334155; margin:0;"></p>
+                        </div>
+                    </div>
+
+                    <div class="sub-card">
+                        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px;">
+                            <h3 style="margin:0;">เปอร์เซ็นต์ความเข้ากันได้กับอีก 15 ไทป์</h3>
+                            <div>
+                                <label for="exp-compat-filter" style="font-size:12px; font-weight:700; color:var(--nav-text); margin-right:6px;">กรองระดับ:</label>
+                                <select class="select-input" id="exp-compat-filter" onchange="window.PinkApp.renderExplorer()" style="padding:6px 10px; font-size:12px;">
+                                    <option value="all">แสดงครบทั้ง 15 ไทป์</option>
+                                    <option value="golden">เฉพาะ Golden Pair ของไทป์นี้</option>
+                                    <option value="high">เข้ากันได้ดีมาก (80% ขึ้นไป)</option>
+                                    <option value="medium">เข้ากันได้ปานกลาง (55% - 79%)</option>
+                                    <option value="low">ต้องปรับตัวกันสูง (ต่ำกว่า 55%)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="grid-2" id="exp-compatibility-list"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sec-theory" class="hidden">
+            <div class="card">
+                <span class="badge">MBTI Foundations • อธิบายละเอียด</span>
+                <h1>1. ความหมายของตัวอักษร MBTI ทั้ง 4 คู่ (8 ตัวอักษร)</h1>
+                <p class="muted">ตัวอักษร 4 ตัวของ MBTI บอกถึงแหล่งพลังงาน วิธีรับข้อมูล เกณฑ์การตัดสินใจ และสไตล์การใช้ชีวิตประจำวัน</p>
+                <div class="jump-bar" id="letters-jump-bar"></div>
+                <div id="letters-detail-container"></div>
+            </div>
+
+            <div class="card">
+                <span class="badge">8 Cognitive Functions • ฟังก์ชันการรับรู้และตัดสินใจเชิงลึก</span>
+                <h1>2. เจาะลึก Cognitive Functions ทั้ง 8 รูปแบบ (Ni, Ne, Si, Se, Ti, Te, Fi, Fe)</h1>
+                <p class="muted">เบื้องหลังตัวอักษร 4 ตัว คือฟังก์ชันการทำงานของสมอง 8 แบบที่บอกว่าแต่ละคนรับข้อมูลจากโลกภายนอกหรือภายใน และตัดสินใจด้วยเหตุผลหรือคุณค่าอย่างไร</p>
+                <div class="jump-bar" id="functions-jump-bar"></div>
+                <div id="functions-detail-container"></div>
+            </div>
+        </section>
+
+        <section id="sec-test" class="hidden">
+            <div class="card">
+                <span class="badge">MBTI Cognitive Functions Test • คลังคำถาม 104 ข้อไม่ซ้ำ</span>
+                <h1>แบบทดสอบค้นหาไทป์ MBTI</h1>
+                <p class="muted">หากอยากลองทำแบบทดสอบเพื่อหาไทป์ของตัวเอง สามารถเลือกจำนวนข้อและรูปแบบคำถามได้ด้านล่าง (สุ่มคำถามไม่ซ้ำข้อในแต่ละรอบสูงสุด 100 ข้อ)</p>
+
+                <div class="control-box">
+                    <div class="grid-2">
+                        <div>
+                            <span class="field-label">1. เลือกรูปแบบการตอบคำถาม</span>
+                            <div class="mode-group">
+                                <button type="button" class="mode-btn active" id="mode-btn-scale" onclick="window.PinkApp.setAnswerMode('scale')">ให้คะแนน 1 - 5</button>
+                                <button type="button" class="mode-btn" id="mode-btn-scenario" onclick="window.PinkApp.setAnswerMode('scenario')">สถานการณ์ (จะทำยังไง)</button>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="field-label" for="mbti-count-select">2. เลือกจำนวนข้อคำถาม</label>
+                            <div style="display:flex; gap:8px;">
+                                <select class="select-input" id="mbti-count-select" onchange="window.PinkApp.onCountSelectChange()">
+                                    <option value="5">5 ข้อ (สั้นมาก)</option>
+                                    <option value="10" selected>10 ข้อ (รวดเร็ว)</option>
+                                    <option value="20">20 ข้อ (กำลังดี)</option>
+                                    <option value="40">40 ข้อ (ละเอียด)</option>
+                                    <option value="60">60 ข้อ (เจาะลึก)</option>
+                                    <option value="100">100 ข้อ (เต็มชุด)</option>
+                                    <option value="custom">กำหนดเอง (1 - 100 ข้อ)</option>
+                                </select>
+                                <input type="number" class="num-input hidden" id="mbti-custom-count" min="1" max="100" value="15" onchange="window.PinkApp.rebuildMbtiTest()">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="status-bar">
+                        <span id="mbti-status-text">กำลังแสดง: 10 ข้อ • โหมดให้คะแนน 1-5 • คลัง 104 ข้อไม่ซ้ำ</span>
+                        <button type="button" class="reshuffle-btn" onclick="window.PinkApp.rebuildMbtiTest()">สุ่มชุดคำถามใหม่</button>
+                    </div>
+                </div>
+
+                <form id="mbti-form" onsubmit="window.PinkApp.submitTest(event)">
+                    <div class="q-list" id="mbti-questions-container"></div>
+                    <button type="submit" class="submit-btn">วิเคราะห์ผลลัพธ์ MBTI ของฉัน</button>
+                </form>
+
+                <div class="result-box hidden" id="mbti-result">
+                    <div class="muted" style="font-weight:700; color:var(--accent-dark);">ผลลัพธ์ไทป์อันดับ 1 ของคุณคือ</div>
+                    <div style="margin:6px 0;">
+                        <span class="big-code" id="mbti-type-code">INTJ</span>
+                        <span class="big-name" id="mbti-type-name">นักออกแบบ</span>
+                    </div>
+                    <div class="badge" id="mbti-type-stack">ฟังก์ชันหลัก: Ni → Te → Fi → Se</div>
+
+                    <div class="sub-card">
+                        <h3>โอกาสและตัวเลือกอันดับรองจากคะแนน Cognitive Functions (#2 และ #3)</h3>
+                        <p class="muted" style="font-size:12px; margin-bottom:10px;">คำนวณเปอร์เซ็นต์ความสอดคล้องจากคะแนน Cognitive Functions ทั้ง 8 ตัวของคุณ หากคะแนนสูสีกันสามารถดูโอกาสของไทป์อันดับ 2 และอันดับ 3 ได้ด้านล่าง</p>
+                        <div class="grid-3" id="mbti-runner-ups"></div>
+                    </div>
+
+                    <div class="sub-card">
+                        <h3>ภาพรวมนิสัยและวิธีคิดเชิงลึก</h3>
+                        <p id="mbti-type-desc" style="font-size:14px; color:#334155;"></p>
+                        <div class="grid-2" style="margin-top:12px;">
+                            <div class="info-panel">
+                                <strong style="color:var(--accent-dark); display:block; margin-bottom:4px;">บทบาทในซีรีส์</strong>
+                                <span id="mbti-type-series" style="font-size:13px; color:#334155;"></span>
+                            </div>
+                            <div class="info-panel">
+                                <strong style="color:var(--accent-mid); display:block; margin-bottom:4px;">อาชีพที่แนะนำ</strong>
+                                <span id="mbti-type-careers" style="font-size:13px; color:#334155;"></span>
+                            </div>
+                        </div>
+                        <div class="grid-2" style="margin-top:12px;">
+                            <div class="info-panel">
+                                <strong style="color:var(--accent-dark); display:block; margin-bottom:4px;">จุดแข็งเด่นชัด</strong>
+                                <span id="mbti-type-strengths" style="font-size:13px; color:#334155;"></span>
+                            </div>
+                            <div class="info-panel">
+                                <strong style="color:var(--gp-bg); display:block; margin-bottom:4px;">มุมมองความสัมพันธ์ &amp; ข้อควรระวัง</strong>
+                                <span id="mbti-type-caution" style="font-size:13px; color:#334155;"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sub-card">
+                        <h3>คะแนน Cognitive Functions ทั้ง 8 รูปแบบ</h3>
+                        <div id="mbti-function-bars"></div>
+                    </div>
+                    <div class="sub-card">
+                        <h3>เปอร์เซ็นต์ความเข้ากันได้กับอีก 15 ไทป์</h3>
+                        <div class="grid-2" id="test-compatibility-list"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        window.PinkApp = (function() {
+            const ALL_FUNCTIONS = ['Ni', 'Ne', 'Si', 'Se', 'Ti', 'Te', 'Fi', 'Fe'];
+            const TYPE_ORDER = ['INTJ','INTP','ENTJ','ENTP','INFJ','INFP','ENFJ','ENFP','ISTJ','ISFJ','ESTJ','ESFJ','ISTP','ISFP','ESTP','ESFP'];
+
+            const THEME_LABELS = {
+                pink: 'Pink (ชมพู)',
+                bw: 'Black & White (ขาว-ดำ)',
+                blue: 'Blue (ฟ้า-น้ำเงิน)',
+                purple: 'Purple (ม่วง)',
+                green: 'Green (เขียว)',
+                yellow: 'Yellow (เหลือง)'
+            };
+
+            const GOLDEN_PAIRS = {
+                'INFJ': ['ENFP', 'ENTP'],
+                'INTJ': ['ENFP', 'ENTP'],
+                'INFP': ['ENFJ', 'ENTJ'],
+                'INTP': ['ENFJ', 'ENTJ'],
+                'ISFJ': ['ESFP', 'ESTP'],
+                'ISTJ': ['ESFP', 'ESTP'],
+                'ISFP': ['ESFJ', 'ESTJ'],
+                'ISTP': ['ESFJ', 'ESTJ'],
+                'ENFJ': ['INFP', 'INTP'],
+                'ENTJ': ['INFP', 'INTP'],
+                'ENFP': ['INFJ', 'INTJ'],
+                'ENTP': ['INFJ', 'INTJ'],
+                'ESFJ': ['ISFP', 'ISTP'],
+                'ESTJ': ['ISFP', 'ISTP'],
+                'ESFP': ['ISFJ', 'ISTJ'],
+                'ESTP': ['ISFJ', 'ISTJ']
+            };
+
+            const mbtiProfiles = {
+                'INTJ': {
+                    name: 'นักออกแบบ (The Architect)',
+                    stack: ['Ni', 'Te', 'Fi', 'Se'],
+                    seriesRole: 'ผู้บงการเบื้องหลัง / อัจฉริยะวางแผนเงียบ ๆ ที่เดินหมากไว้ล่วงหน้าหลายก้าว หรือตัวละครสายสืบสวน/กลยุทธ์ที่อ่านเกมขาดจนคนอื่นตามไม่ทัน',
+                    careers: 'นักวางกลยุทธ์องค์กร (Strategy Planner), สถาปนิกซอฟต์แวร์/ระบบ (Systems Architect), Data Scientist, ผู้จัดการกองทุน/การลงทุน, ที่ปรึกษาธุรกิจ',
+                    desc: 'INTJ เป็นนักวางกลยุทธ์ที่มองเห็นภาพรวมและแนวโน้มระยะยาวได้ชัดเจนมาก พวกเขามักเชื่อมโยงเหตุการณ์ที่ยังไม่เกิดขึ้นเข้าด้วยกันด้วยสัญชาตญาณภายใน (Ni) แล้วเปลี่ยนความคิดนามธรรมให้กลายเป็นแผนปฏิบัติที่วัดผลได้จริงด้วยตรรกะเชิงระบบ (Te) ในชีวิตประจำวันมักดูนิ่งขรึม โฟกัสกับแก่นของเรื่องมากกว่าการคุยเรื่องทั่วไป ชอบพัฒนาตัวเองและระบบงานให้ดีขึ้นอย่างต่อเนื่อง และมีมาตรฐานสูงกับสิ่งที่ลงมือทำ',
+                    strengths: 'มองการณ์ไกลอ่านเกมขาด วางแผนและจัดระบบงานเป็นขั้นเป็นตอน ตัดสินใจบนเหตุผลและเป้าหมายได้เด็ดขาด มีวินัยและโฟกัสสูงเมื่อตั้งใจทำสิ่งใดแล้ว',
+                    caution: 'อาจดูเย็นชา เข้าถึงยาก หรือพูดตรงเกินไปในสายตาคนอื่น บางครั้งจมอยู่กับภาพอนาคตหรือแผนการจนลืมดูแลรายละเอียดปัจจุบันหรืออารมณ์อ่อนไหวของคนรอบข้าง'
+                },
+                'INTP': {
+                    name: 'นักตรรกะ (The Logician)',
+                    stack: ['Ti', 'Ne', 'Si', 'Fe'],
+                    seriesRole: 'นักวิทยาศาสตร์/แฮ็กเกอร์/นักวิเคราะห์ข้อมูลประจำทีม ที่มักไขปริศนาหรือหาช่องโหว่ของระบบได้จากมุมมองแปลกใหม่ แต่ดูชิล ๆ เหมือนไม่ค่อยอินดราม่า',
+                    careers: 'วิศวกรซอฟต์แวร์ / AI Researcher, นักวิเคราะห์ข้อมูล (Data Analyst), นักวิจัย/นักวิชาการ, Game Designer, นักเขียนบทแนวไซไฟ/ปริศนา',
+                    desc: 'INTP เป็นนักคิดที่หลงใหลในการทำความเข้าใจหลักการและกลไกเบื้องหลังของทุกสิ่ง พวกเขาใช้ตรรกะภายใน (Ti) ในการรื้อโครงสร้าง หาจุดขัดแย้ง และสร้างความเข้าใจที่แม่นยำ ทำงานร่วมกับไอเดียแตกแขนง (Ne) ที่ทำให้มองเห็นมุมมองใหม่ ๆ ได้เสมอ มักใช้เวลาคิดทบทวนในหัวอย่างลึกซึ้ง ไม่ค่อยยึดติดกับธรรมเนียมเดิมหากพิสูจน์ได้ว่าไม่สมเหตุสมผล และชอบแลกเปลี่ยนความคิดเห็นที่เปิดกว้าง',
+                    strengths: 'วิเคราะห์ปัญหาซับซ้อนได้เฉียบคม ยืดหยุ่นทางความคิด เปิดรับสมมติฐานใหม่ ๆ จับจุดผิดพลาดในตรรกะได้ไว และไม่ตัดสินคนอื่นจากเปลือกนอกง่าย ๆ',
+                    caution: 'อาจคิดเยอะหรือวิเคราะห์นานจนเริ่มลงมือทำช้า เบื่อง่ายเมื่อต้องทำซ้ำเป็นเวลานาน และบางครั้งสื่อสารความรู้สึกหรือความต้องการทางอารมณ์ของตัวเองได้ไม่ชัดเจน'
+                },
+                'ENTJ': {
+                    name: 'ผู้บัญชาการ (The Commander)',
+                    stack: ['Te', 'Ni', 'Se', 'Fi'],
+                    seriesRole: 'ซีอีโอไฟแรง / หัวหน้าทีมตัวท็อป / ผู้นำการปฏิรูป ที่เข้ามาจัดระเบียบสถานการณ์วุ่นวาย ปลุกไฟคนในทีม และพาไปสู่เป้าหมายใหญ่แบบไม่ย่อท้อ',
+                    careers: 'CEO / ผู้บริหารระดับสูง, ผู้ก่อตั้งสตาร์ทอัป (Founder), Management Consultant, Product Manager, ทนายความ/ผู้บริหารโครงการใหญ่',
+                    desc: 'ENTJ เป็นผู้นำที่เปี่ยมด้วยพลังขับเคลื่อนและวิสัยทัศน์ มองเห็นเป้าหมายชัดเจนและเก่งในการจัดสรรทรัพยากร เวลา และผู้คนให้เดินหน้าไปสู่ผลลัพธ์อย่างมีประสิทธิภาพ ใช้เหตุผลเชิงระบบ (Te) ผสานกับการคาดการณ์แนวโน้ม (Ni) ทำให้โดดเด่นทั้งการวางกลยุทธ์ระยะยาวและการลงมือสั่งการหน้างาน ชอบความชัดเจน ความก้าวหน้า และความท้าทายที่เปิดโอกาสให้สร้างความเปลี่ยนแปลง',
+                    strengths: 'เด็ดขาด มีภาวะผู้นำสูง เปลี่ยนไอเดียให้เป็นความสำเร็จที่เป็นรูปธรรมได้เก่ง จัดระเบียบทีมและงานได้ดี และกล้าตัดสินใจในสถานการณ์กดดัน',
+                    caution: 'อาจกดดันตัวเองและคนรอบข้างมากเกินไปเมื่อทุกอย่างไม่เป็นไปตามแผน ใจร้อนเมื่อเห็นงานล่าช้าหรือไม่มีประสิทธิภาพ และควรระวังการมองข้ามความรู้สึกของผู้อื่นระหว่างเร่งงาน'
+                },
+                'ENTP': {
+                    name: 'นักโต้วาที (The Debater)',
+                    stack: ['Ne', 'Ti', 'Fe', 'Si'],
+                    seriesRole: 'ตัวปั่นไอเดีย / คนพูดเก่งไหวพริบจัดจ้าน ที่มักพลิกสถานการณ์ด้วยคำพูดหรือแผนฉุกเฉิน ชอบตั้งคำถามกับกฎเดิม และทำให้เรื่องตึงเครียดดูมีสีสันขึ้นมาได้',
+                    careers: 'Creative Director / นักโฆษณา, Entrepreneur / นักพัฒนาธุรกิจ, พิธีกร/นักพูด/นักเจรจาต่อรอง, Product Strategist, ที่ปรึกษาด้านนวัตกรรม',
+                    desc: 'ENTP เป็นนักคิดนอกกรอบที่มองเห็นความเป็นไปได้และโอกาสใหม่ ๆ ได้ไวกว่าคนทั่วไป สนุกกับการตั้งคำถาม ทดลองมุมมองที่ต่างออกไป และถกเถียงเพื่อลับคมความคิด (Ne + Ti) มีเสน่ห์ในการสื่อสาร ปรับตัวเข้ากับบทสนทนาได้หลากหลาย คุยสนุกไม่น่าเบื่อ และตื่นเต้นกับความท้าทายหรือเรื่องแปลกใหม่ที่เข้ามาเสมอ',
+                    strengths: 'สร้างสรรค์ไอเดียได้รวดเร็ว ปรับตัวเก่ง แก้ปัญหาเฉพาะหน้าได้คล่อง คุยสนุกกระตุ้นบรรยากาศได้ดี และมองเห็นทางออกทางเลือกได้หลายทาง',
+                    caution: 'อาจเริ่มหลายโปรเจกต์พร้อมกันแต่ปิดงานช้า เบื่อง่ายเมื่อหมดความท้าทาย และบางครั้งเผลอโต้แย้งเพื่อความสนุกทางความคิดจนกระทบความรู้สึกของคู่สนทนา'
+                },
+                'INFJ': {
+                    name: 'ผู้แนะนำ (The Advocate)',
+                    stack: ['Ni', 'Fe', 'Ti', 'Se'],
+                    seriesRole: 'ผู้หยั่งรู้ / ที่ปรึกษาทางใจของพระเอก-นางเอก ที่มองทะลุเจตนาแท้จริงของตัวละครอื่น มักแบกปมลึก ๆ ไว้ในใจ และคอยชี้นำด้วยเหตุผลผสมความเข้าใจมนุษย์',
+                    careers: 'นักจิตวิทยา/นักให้คำปรึกษา (Counselor), นักเขียน/นักเล่าเรื่อง, UX Researcher, นักพัฒนาองค์กร/HR เชิงวัฒนธรรม, นักวางแผนด้านสังคมหรือการศึกษา',
+                    desc: 'INFJ เป็นผู้ที่ผสานการหยั่งรู้เชิงลึก (Ni) เข้ากับความเข้าใจอารมณ์และบรรยากาศของผู้คน (Fe) มักมองเห็นความหมายที่ซ่อนอยู่เบื้องหลังคำพูดหรือพฤติกรรมของผู้อื่น และให้ความสำคัญกับคุณค่าความหมายของชีวิต มักดูสงบสุภาพแต่มีความมุ่งมั่นภายในสูง และอยากช่วยเหลือให้ผู้คนหรือสังคมเติบโตไปในทิศทางที่ดีขึ้น',
+                    strengths: 'เข้าใจจิตใจและอารมณ์คนอื่นได้ลึกซึ้ง มีวิสัยทัศน์ที่เปี่ยมด้วยคุณค่า ใส่ใจรายละเอียดทางใจ และทุ่มเทให้กับสิ่งที่เชื่อมั่นอย่างจริงจัง',
+                    caution: 'มักแบกรับอารมณ์หรือความทุกข์ของคนรอบข้างไว้มากเกินไปจนหมดพลัง และเก็บตัวเงียบหรือถอยห่างเมื่อรู้สึกว่าไม่มีใครเข้าใจโลกภายในของตน'
+                },
+                'INFP': {
+                    name: 'ผู้ไกล่เกลี่ย (The Mediator)',
+                    stack: ['Fi', 'Ne', 'Si', 'Te'],
+                    seriesRole: 'ตัวละครที่มีหัวใจบริสุทธิ์และโลกจินตนาการสวยงาม มักเป็นจุดเปลี่ยนทางอารมณ์ของเรื่อง ยึดมั่นในความจริงใจและอุดมคติของตัวเองแม้โลกจะเปลี่ยนไป',
+                    careers: 'นักเขียนนิยาย/บทละคร, ศิลปิน/นักออกแบบงานสร้างสรรค์, นักจิตวิทยา/นักบำบัด, Content Creator สายเล่าเรื่อง/ไลฟ์สไตล์, นักแปล',
+                    desc: 'INFP เป็นคนที่มีค่านิยมและความรู้สึกภายในชัดเจน (Fi) ทำงานร่วมกับจินตนาการและความเป็นไปได้อันหลากหลาย (Ne) ให้ความสำคัญกับความจริงใจ ความหมายของชีวิต และความเป็นตัวตน มักอ่อนโยน มีความคิดสร้างสรรค์ รับรู้ความรู้สึกของผู้อื่นได้ละเอียดอ่อน และต้องการใช้ชีวิตให้สอดคล้องกับสิ่งที่หัวใจเชื่อมั่น',
+                    strengths: 'ซื่อสัตย์ต่อตัวตนและค่านิยมสูง เห็นอกเห็นใจผู้อื่นอย่างแท้จริง มีมุมมองเชิงศิลปะหรือแนวคิดที่ลึกซึ้ง และไม่ตัดสินคนอื่นอย่างแข็งกระด้าง',
+                    caution: 'อาจอ่อนไหวง่ายต่อความขัดแย้งหรือคำวิจารณ์รุนแรง ผัดวันประกันพรุ่งเมื่อรู้สึกว่างานขาดความหมายหรือแรงบันดาลใจ และบางครั้งเก็บตัวเมื่อเครียด'
+                },
+                'ENFJ': {
+                    name: 'ตัวเอก (The Protagonist)',
+                    stack: ['Fe', 'Ni', 'Se', 'Ti'],
+                    seriesRole: 'หัวหน้าทีมที่ทุกคนรักและเชื่อใจ / คนปลุกพลังใจของกลุ่ม ที่คอยเชื่อมคนต่างนิสัยเข้าด้วยกัน อ่านสีหน้าคนเก่ง และพาทีมก้าวผ่านวิกฤตไปด้วยกัน',
+                    careers: 'People / HR Leader, โค้ช/วิทยากร/ครูผู้สร้างแรงบันดาลใจ, PR & Communications Lead, ผู้จัดการฝ่ายพัฒนาชุมชน/ลูกค้าสัมพันธ์, Producer',
+                    desc: 'ENFJ เป็นผู้นำด้านความสัมพันธ์และแรงบันดาลใจ เก่งในการรับรู้ความต้องการของกลุ่ม (Fe) และมองเห็นศักยภาพในอนาคตของแต่ละคน (Ni) มักเป็นศูนย์กลางที่เชื่อมผู้คนเข้าด้วยกัน สื่อสารให้กำลังใจเก่ง อ่านบรรยากาศห้องได้ไว และผลักดันทีมให้ก้าวไปข้างหน้าด้วยความร่วมมือและความเข้าใจซึ่งกันและกัน',
+                    strengths: 'สื่อสารและสร้างแรงบันดาลใจได้ยอดเยี่ยม ใส่ใจคนรอบข้าง ประสานงานเก่ง และช่วยดึงศักยภาพของคนอื่นออกมาได้',
+                    caution: 'มักทุ่มเทดูแลคนอื่นจนลืมดูแลความต้องการของตัวเอง อาจรู้สึกเครียดหนักเมื่อเกิดความขัดแย้งที่แก้ไม่ได้ในกลุ่ม และบางครั้งกังวลกับการตอบรับของคนรอบข้างมากเกินไป'
+                },
+                'ENFP': {
+                    name: 'นักรณรงค์ (The Campaigner)',
+                    stack: ['Ne', 'Fi', 'Te', 'Si'],
+                    seriesRole: 'ตัวเปิดโลกใหม่ / เพื่อนซี้พลังงานล้น ที่ชวนคนอื่นออกนอกกรอบ ค้นพบความฝันหรือตัวตนใหม่ ๆ มักเป็นคนทำให้เรื่องราวมีชีวิตชีวาและเต็มไปด้วยความหวัง',
+                    careers: 'Creative / Brand Strategist, Content Creator / Influencer, นักการตลาดสายแคมเปญ, นักข่าว/พิธีกรสายวาไรตี้, ผู้จัดงาน/อีเวนต์',
+                    desc: 'ENFP เป็นคนที่มีพลังบวก ความอยากรู้อยากเห็น และหัวใจที่ยึดมั่นในคุณค่าของตัวเอง ผสานการมองหาความเป็นไปได้ใหม่ ๆ (Ne) เข้ากับความรู้สึกที่แท้จริง (Fi) มักเข้ากับคนง่าย มีเรื่องเล่าหรือไอเดียสนุก ๆ เสมอ ปรับตัวเก่ง และมองโลกในแง่ของการเติบโต ประสบการณ์ และโอกาสใหม่ ๆ',
+                    strengths: 'มีชีวิตชีวา สร้างแรงบันดาลใจให้คนรอบข้างได้ง่าย ปรับตัวเก่ง มองเห็นศักยภาพที่ซ่อนอยู่ในผู้คน และเปิดใจรับสิ่งใหม่ ๆ เสมอ',
+                    caution: 'วอกแวกหรือเปลี่ยนความสนใจง่ายเมื่อเจอสิ่งที่น่าสนใจกว่า และอาจรู้สึกอึดอัดหากต้องอยู่ในกฎเกณฑ์ตายตัวหรืองานเอกสารซ้ำซากนานเกินไป'
+                },
+                'ISTJ': {
+                    name: 'นักคำนวณ (The Logistician)',
+                    stack: ['Si', 'Te', 'Fi', 'Ne'],
+                    seriesRole: 'นายตำรวจ/หัวหน้าฝ่ายปฏิบัติการ/ผู้รักษากฎ ที่ยึดหลักฐาน ข้อเท็จจริง และระเบียบเป๊ะ ๆ ไม่หวั่นไหวกับกระแสหรือคำพูดสวยหรูถ้าไม่มีหลักฐานยืนยัน',
+                    careers: 'นักบัญชี/นักตรวจสอบบัญชี (Auditor), วิศวกรควบคุมคุณภาพ/การผลิต, เจ้าหน้าที่กฎหมาย/การเงิน/โลจิสติกส์, Project Controller',
+                    desc: 'ISTJ เป็นคนที่มีความน่าเชื่อถือสูง ยึดมั่นในข้อเท็จจริง ประสบการณ์ที่พิสูจน์แล้ว และความรับผิดชอบ ใช้ความจำและมาตรฐานที่เป็นระบบ (Si + Te) ในการรักษาคุณภาพงานและคำมั่นสัญญา เป็นเสาหลักที่ทำให้งานเดินหน้าอย่างมั่นคงไม่ตกหล่น ชอบความชัดเจน ระเบียบ และความสม่ำเสมอในชีวิต',
+                    strengths: 'ละเอียด รอบคอบ ตรงต่อเวลา มีวินัยสูง พึ่งพาได้ และทำตามสิ่งที่รับปากไว้จนสำเร็จตามมาตรฐาน',
+                    caution: 'อาจระมัดระวังหรือต่อต้านการเปลี่ยนแปลงกะทันหันที่ยังไม่มีข้อมูลรองรับชัดเจน และแสดงอารมณ์ความรู้สึกออกมาน้อยจนดูแข็งหรือจริงจังเกินไป'
+                },
+                'ISFJ': {
+                    name: 'ผู้ตั้งรับ (The Defender)',
+                    stack: ['Si', 'Fe', 'Ti', 'Ne'],
+                    seriesRole: 'ผู้ดูแลเบื้องหลังที่คอยเตรียมเสบียง รักษาแผลใจ และจำรายละเอียดเล็ก ๆ ของทุกคนได้เสมอ มักเป็นคนที่ทำให้บ้านหรือทีมอบอุ่นและปลอดภัยที่สุด',
+                    careers: 'พยาบาล/บุคลากรสายดูแลสุขภาพ, ครูประถม/ผู้ดูแลเด็ก, ฝ่ายดูแลลูกค้า/Customer Care, ฝ่ายบุคคล (HR Operations), นักจัดการสำนักงาน',
+                    desc: 'ISFJ เป็นผู้ดูแลที่อบอุ่นและใส่ใจรายละเอียดเล็ก ๆ น้อย ๆ ของคนใกล้ตัว ใช้ความทรงจำและประสบการณ์ (Si) ร่วมกับการดูแลความรู้สึกของผู้อื่น (Fe) มักสังเกตเห็นว่าใครต้องการความช่วยเหลือหรือกำลังไม่สบายใจก่อนใคร พร้อมซัพพอร์ตอย่างเงียบ ๆ และช่วยรักษาบรรยากาศที่อบอุ่นมั่นคง',
+                    strengths: 'อ่อนโยน อดทน จำรายละเอียดเกี่ยวกับผู้คนได้ดี ซัพพอร์ตเก่ง และสร้างความรู้สึกปลอดภัยอบอุ่นให้คนรอบข้าง',
+                    caution: 'มักเกรงใจและยอมเสียสละให้คนอื่นมากเกินไปจนเก็บความน้อยใจไว้คนเดียว และไม่ค่อยกล้าปฏิเสธคำขอของผู้อื่นแม้ตัวเองจะเหนื่อยอยู่'
+                },
+                'ESTJ': {
+                    name: 'ผู้บริหาร (The Executive)',
+                    stack: ['Te', 'Si', 'Ne', 'Fi'],
+                    seriesRole: 'หัวหน้างานสายสั่งการ / ผู้อำนวยการโรงเรียนหรือองค์กร ที่ชัดเจน ตรงไปตรงมา วางกติกาชัด และทำให้ทุกอย่างเดินตามแผนจนสำเร็จ',
+                    careers: 'Operations Manager, ผู้จัดการฝ่ายขาย/โครงการ, ผู้บริหารธุรกิจขนาดกลาง-ใหญ่, เจ้าหน้าที่รัฐ/บริหารจัดการองค์กร',
+                    desc: 'ESTJ เป็นนักจัดระเบียบและบริหารจัดการที่ชัดเจนตรงไปตรงมา ใช้หลักการที่เป็นรูปธรรม (Te) และประสบการณ์ที่มั่นคง (Si) ในการวางกฎเกณฑ์ ขั้นตอน และความรับผิดชอบ ชอบเห็นงานเดินเป็นระบบ ชัดเจน และสำเร็จตามเป้า เป็นคนที่ไว้ใจได้เวลาต้องการคนคุมงานหรือจัดการเรื่องให้เสร็จจริง',
+                    strengths: 'จัดการงานและคนได้เป็นระบบ ชัดเจนในหน้าที่ กล้าตัดสินใจ ตรงไปตรงมา และผลักดันให้เกิดผลลัพธ์จริง',
+                    caution: 'อาจเข้มงวดหรือใจร้อนเมื่อเห็นคนทำงานล่าช้าหรือผิดระเบียบ และควรเปิดพื้นที่รับฟังมุมมองหรือวิธีทำที่แตกต่างมากขึ้น'
+                },
+                'ESFJ': {
+                    name: 'ผู้ให้คำปรึกษา (The Consul)',
+                    stack: ['Fe', 'Si', 'Ne', 'Ti'],
+                    seriesRole: 'พี่ใหญ่ใจดีของกลุ่ม / ผู้ประสานสัมพันธ์ ที่รู้ว่าใครชอบกินอะไร ใครกำลังนอยด์ คอยจัดงานเลี้ยงหรือเชื่อมมิตรภาพให้ทุกคนสนิทกัน',
+                    careers: 'Event / Hospitality Manager, Customer Success / Account Manager, ฝ่ายประชาสัมพันธ์/กิจกรรม, ครู/นักประสานงานโครงการ',
+                    desc: 'ESFJ เป็นคนเข้าสังคมเก่งที่ใส่ใจบรรยากาศความสัมพันธ์และธรรมเนียมปฏิบัติที่ดี ใช้การรับรู้อารมณ์ส่วนรวม (Fe) ร่วมกับความใส่ใจในรายละเอียดชีวิตประจำวัน (Si) ชอบดูแลต้อนรับ ช่วยเหลือเพื่อนฝูง และทำให้ทุกคนรู้สึกเป็นส่วนหนึ่งของกลุ่ม เป็นคนอบอุ่นที่คอยประคองความกลมเกลียว',
+                    strengths: 'มีน้ำใจ เข้ากับคนง่าย ดูแลเอาใจใส่เก่ง ต้อนรับขับสู้ดี และช่วยรักษาความกลมเกลียวในครอบครัวและทีมงาน',
+                    caution: 'อาจพึ่งพาการตอบรับหรือคำชมจากคนรอบข้างมากเกินไป และเครียดง่ายเมื่อถูกตำหนิหรือเห็นคนใกล้ตัวไม่พอใจกัน'
+                },
+                'ISTP': {
+                    name: 'ผู้เชี่ยวชาญภาคปฏิบัติ (The Virtuoso)',
+                    stack: ['Ti', 'Se', 'Ni', 'Fe'],
+                    seriesRole: 'สายลุยนิ่ง ๆ / ช่างฝีมือหรือนักสู้สายปฏิบัติ ที่ไม่พูดเยอะแต่ลงมือแก้ปัญหาหน้างานได้เฉียบขาด เวลามีเหตุฉุกเฉินมักเป็นคนที่นิ่งที่สุด',
+                    careers: 'วิศวกรภาคสนาม/ฮาร์ดแวร์/ซ่อมบำรุง, ช่างภาพ/ช่างตัดต่อวิดีโอ, นักวิเคราะห์ระบบ/เทคนิค, เชฟ/ช่างฝีมือเฉพาะทาง, นักกีฬา/สายปฏิบัติการ',
+                    desc: 'ISTP เป็นนักแก้ปัญหาภาคปฏิบัติที่ใจเย็นและสังเกตการณ์เก่ง ผสานการวิเคราะห์กลไกเหตุผล (Ti) เข้ากับการรับรู้สถานการณ์ตรงหน้าและลงมือทำจริง (Se) ไม่ชอบทฤษฎีฟุ้งฝันที่จับต้องไม่ได้ แต่เก่งมากเวลาต้องแก้ปัญหาเฉพาะหน้าหรือจัดการเรื่องหน้างาน เคารพพื้นที่ส่วนตัวของตัวเองและผู้อื่น',
+                    strengths: 'เยือกเย็นในภาวะฉุกเฉิน แก้ปัญหาหน้างานเก่ง ช่างสังเกต ลงมือทำไว และเคารพอิสระของผู้อื่น',
+                    caution: 'มักเว้นระยะห่างทางอารมณ์ ชอบทำอะไรตามจังหวะของตัวเอง และอาจดูคาดเดายากสำหรับคนที่ต้องการการสื่อสารหรือความชัดเจนต่อเนื่อง'
+                },
+                'ISFP': {
+                    name: 'นักผจญภัย (The Adventurer)',
+                    stack: ['Fi', 'Se', 'Ni', 'Te'],
+                    seriesRole: 'ตัวละครสายอาร์ต/รักอิสระ ที่มีสไตล์ชัดเจนและหัวใจอบอุ่น มักแสดงออกผ่านการกระทำหรือผลงานมากกว่าคำพูด และคอยซัพพอร์ตคนใกล้ตัวแบบละมุน ๆ',
+                    careers: 'Graphic / Fashion / Interior Designer, ช่างภาพ/ศิลปิน/นักออกแบบผลิตภัณฑ์, นักแต่งเพลง/ครีเอทีฟสายภาพ, นักจัดดอกไม้/สไตลิสต์',
+                    desc: 'ISFP เป็นผู้รักอิสระที่มีความละเมียดละไมทางอารมณ์และสุนทรียภาพ ใช้ความรู้สึกและค่านิยมภายใน (Fi) ร่วมกับการสัมผัสประสบการณ์ตรงในปัจจุบัน (Se) ชอบใช้ชีวิตเรียบง่ายแต่มีความหมาย สื่อสารตัวตนผ่านการกระทำ งานศิลปะ หรือรสนิยมที่เป็นเอกลักษณ์ และปรับตัวเข้ากับบรรยากาศรอบตัวได้นุ่มนวล',
+                    strengths: 'อ่อนโยน ไม่ตัดสินคนอื่นง่าย ๆ มีรสนิยมและสัมผัสทางอารมณ์ละเอียด ปรับตัวนุ่มนวล และซื่อสัตย์ต่อความรู้สึกของตัวเอง',
+                    caution: 'มักหลีกเลี่ยงการเผชิญหน้าหรือการปะทะตรง ๆ และอาจลังเลเมื่อต้องวางแผนระยะยาวหรือตัดสินใจผูกมัดตัวเองนาน ๆ'
+                },
+                'ESTP': {
+                    name: 'ผู้ประกอบการ (The Entrepreneur)',
+                    stack: ['Se', 'Ti', 'Fe', 'Ni'],
+                    seriesRole: 'ตัวแสบไหวพริบไว / สายบุกหน้างาน ที่อ่านเกมออกเร็ว กล้าเสี่ยงกล้าลอง และมักหาทางรอดหรือช่องทางใหม่ ๆ ได้ในเสี้ยววินาที',
+                    careers: 'Sales / Business Development, Entrepreneur / เจ้าของธุรกิจสายปฏิบัติ, นักการตลาดภาคสนาม/อีเวนต์, ที่ปรึกษาการเจรจา, สายกีฬา/บันเทิงสด',
+                    desc: 'ESTP เป็นคนคล่องแคล่วที่ตื่นตัวกับปัจจุบันและชอบลงมือทำทันที ใช้การรับรู้สิ่งเร้ารอบตัวแบบเรียลไทม์ (Se) คู่กับการวิเคราะห์จุดได้เปรียบและกลไกสถานการณ์ (Ti) มักอ่านเกมออกไว กล้าทดลอง กล้าตัดสินใจ และมีไหวพริบสูง ทำให้เก่งเวลาต้องรับมือกับสถานการณ์ที่เปลี่ยนเร็ว',
+                    strengths: 'มีไหวพริบดีเยี่ยม ปรับตัวเข้ากับสถานการณ์เปลี่ยนผันได้ไว กล้าลงมือทำ แก้ปัญหาเฉพาะหน้าฉับไว และสร้างสีสันได้ดี',
+                    caution: 'อาจเบื่อง่ายกับแผนการยาว ๆ ที่ยังไม่เห็นผล หรือเผลอตัดสินใจเร็วเกินไปโดยไม่ได้คิดถึงผลกระทบระยะยาว'
+                },
+                'ESFP': {
+                    name: 'ผู้มอบความบันเทิง (The Entertainer)',
+                    stack: ['Se', 'Fi', 'Te', 'Ni'],
+                    seriesRole: 'ตัวสร้างเสียงหัวเราะและพลังบวกของกลุ่ม ที่ทำให้บรรยากาศไม่เคยแห้งแล้ง ชอบแบ่งปันความสุข อยู่กับปัจจุบันเก่ง และเป็นเพื่อนที่ชวนไปไหนก็สนุก',
+                    careers: 'พิธีกร/นักแสดง/สายบันเทิง, Event / Lifestyle Creator, ที่ปรึกษาด้านความงาม/แฟชั่น/ไลฟ์สไตล์, ฝ่ายบริการลูกค้า/ต้อนรับ',
+                    desc: 'ESFP เป็นคนร่าเริง สดใส และเต็มไปด้วยพลังแห่งปัจจุบัน ใช้การรับรู้ประสบการณ์ตรง (Se) ร่วมกับความรู้สึกจริงใจและความอบอุ่น (Fi) ชอบแบ่งปันความสุข สร้างรอยยิ้ม และทำให้ช่วงเวลาธรรมดากลายเป็นความทรงจำที่มีชีวิตชีวา เป็นคนเปิดเผย มีน้ำใจ และเข้ากับผู้คนได้ง่าย',
+                    strengths: 'เป็นมิตร สร้างบรรยากาศสนุกสนานได้ดี มีน้ำใจ ใช้ชีวิตอยู่กับปัจจุบันได้อย่างเต็มที่ และเข้ากับคนง่าย',
+                    caution: 'อาจหลีกเลี่ยงเรื่องเครียดหรือการวางแผนซับซ้อน และบางครั้งตอบสนองต่ออารมณ์หรือสิ่งล่อใจตรงหน้าเร็วเกินไป'
+                }
+            };
+            // === PASTE PART 2 BELOW THIS LINE ===
+            const LETTERS_GUIDE = [
+                {
+                    id: 'letter-ei',
+                    code: 'E vs I',
+                    title: 'Extraversion (เปิดรับโลกภายนอก) vs Introversion (โลกภายใน)',
+                    detail: 'ตัวอักษรตัวแรกบอกถึง “แหล่งเติมพลังงาน” และทิศทางความสนใจหลักของสมอง คนกลุ่ม E (Extraversion) มักได้พลังงานจากการพูดคุย แลกเปลี่ยนไอเดียกับผู้คน และลงมือมีปฏิสัมพันธ์กับสิ่งแวดล้อมรอบตัว ยิ่งได้คุยหรือออกกิจกรรมยิ่งรู้สึกตื่นตัว ในขณะที่คนกลุ่ม I (Introversion) ได้พลังงานจากการอยู่กับความคิดของตัวเอง การทบทวนเงียบ ๆ หรือการพูดคุยเชิงลึกแบบตัวต่อตัว แม้คนกลุ่ม I จะเข้าสังคมเก่งได้เหมือนกัน แต่หลังจากเจอผู้คนจำนวนมากจะต้องการเวลาพักเพื่อชาร์จพลังกลับมาเสมอ'
+                },
+                {
+                    id: 'letter-sn',
+                    code: 'S vs N',
+                    title: 'Sensing (รับรู้ข้อเท็จจริงและปัจจุบัน) vs iNtuition (สัญชาตญาณและภาพรวม)',
+                    detail: 'ตัวอักษรตัวที่สองบอกถึง “วิธีรับและประมวลผลข้อมูล” คนกลุ่ม S (Sensing) โฟกัสกับสิ่งที่จับต้องได้จริงผ่านประสาทสัมผัสทั้ง 5 เชื่อถือข้อเท็จจริง ประสบการณ์ตรง รายละเอียดที่ชัดเจน และขั้นตอนที่พิสูจน์แล้วว่าใช้ได้ผลจริง ส่วนคนกลุ่ม N (iNtuition) มักมองข้ามรายละเอียดปลีกย่อยไปหาภาพรวม ความหมายแฝง รูปแบบความเชื่อมโยง และความเป็นไปได้ในอนาคต ชอบตั้งคำถามว่า “จะเป็นอย่างไรถ้า...” และสนุกกับแนวคิดเชิงนามธรรมหรือจินตนาการใหม่ ๆ'
+                },
+                {
+                    id: 'letter-tf',
+                    code: 'T vs F',
+                    title: 'Thinking (ตัดสินใจด้วยตรรกะและเหตุผล) vs Feeling (ตัดสินใจด้วยคุณค่าและความรู้สึก)',
+                    detail: 'ตัวอักษรตัวที่สามบอกถึง “เกณฑ์หลักที่ใช้ตัดสินใจ” คนกลุ่ม T (Thinking) ให้ความสำคัญกับความถูกต้องเชิงตรรกะ ความเป็นกลาง เหตุและผล และประสิทธิภาพของระบบ พวกเขามักถอยออกมามองปัญหาจากมุมนอกเพื่อหาทางออกที่สมเหตุสมผลที่สุด แม้บางครั้งอาจฟังดูตรงไปตรงมา ส่วนคนกลุ่ม F (Feeling) ให้ความสำคัญกับคุณค่าทางใจ ความกลมเกลียว ความเห็นอกเห็นใจ และผลกระทบที่การตัดสินใจนั้นมีต่อความรู้สึกของผู้คน ไม่ได้แปลว่าไม่มีเหตุผล แต่เลือกชั่งน้ำหนักเรื่องความสัมพันธ์และหัวใจเป็นหลัก'
+                },
+                {
+                    id: 'letter-jp',
+                    code: 'J vs P',
+                    title: 'Judging (มีแบบแผนและข้อสรุปชัดเจน) vs Perceiving (ยืดหยุ่นและเปิดรับทางเลือก)',
+                    detail: 'ตัวอักษรตัวที่สี่บอกถึง “สไตล์การจัดการชีวิตและการทำงาน” คนกลุ่ม J (Judging) สบายใจเมื่อมีแผนการชัดเจน รู้กำหนดการล่วงหน้า จัดระเบียบสิ่งต่าง ๆ ให้เรียบร้อย และตัดสินใจปิดจบเรื่องให้เสร็จเป็นขั้น ๆ ไม่ชอบความคลุมเครือหรือการเปลี่ยนแผนกะทันหัน ส่วนคนกลุ่ม P (Perceiving) ชอบความยืดหยุ่น การเปิดกว้างรับข้อมูลหรือโอกาสใหม่ ๆ ไปเรื่อย ๆ ปรับตัวตามสถานการณ์เฉพาะหน้าเก่ง และมักรู้สึกว่าแผนที่ตายตัวเกินไปทำให้เสียอิสระในการค้นพบทางเลือกที่ดีกว่า'
+                }
+            ];
+
+            const FUNCTIONS_GUIDE = [
+                {
+                    id: 'fn-Ni',
+                    code: 'Ni',
+                    name: 'Introverted Intuition (สัญชาตญาณหยั่งรู้เชิงลึก)',
+                    detail: 'Ni คือการทำงานของจิตใต้สำนึกที่รวบรวมข้อมูลและสัญญาณรอบตัวมาตกผลึกเป็น “ภาพรวมเดียว” หรือข้อสรุปที่ชัดเจนเกี่ยวกับแนวโน้มในอนาคต คนที่ใช้ Ni เด่น (เช่น INTJ, INFJ) มักมองเห็นแก่นแท้ของสถานการณ์และคาดการณ์จุดเปลี่ยนล่วงหน้าได้แม่นยำโดยไม่ต้องไล่เรียงทีละขั้นตอน เป็นฟังก์ชันที่เน้นความลึก วิสัยทัศน์ระยะยาว และการตกผลึกทางความคิด'
+                },
+                {
+                    id: 'fn-Ne',
+                    code: 'Ne',
+                    name: 'Extraverted Intuition (สัญชาตญาณแตกแขนงความเป็นไปได้)',
+                    detail: 'Ne คือการมองเห็นความเชื่อมโยง โอกาส และไอเดียใหม่ ๆ จากสิ่งรอบตัวแบบแตกแขนงไม่รู้จบ คนที่ใช้ Ne เด่น (เช่น ENTP, ENFP) มักเชื่อมโยงเรื่องที่ดูไม่เกี่ยวกันให้กลายเป็นไอเดียสร้างสรรค์ได้ไว สนุกกับการระดมสมอง ตั้งสมมติฐานใหม่ และมองเห็นทางเลือกหลากหลายพร้อมกัน เป็นฟังก์ชันที่ขับเคลื่อนด้วยความอยากรู้อยากเห็นและนวัตกรรม'
+                },
+                {
+                    id: 'fn-Si',
+                    code: 'Si',
+                    name: 'Introverted Sensing (การรับรู้และจดจำประสบการณ์ภายใน)',
+                    detail: 'Si คือการเก็บบันทึกรายละเอียด ความรู้สึก และบทเรียนจากประสบการณ์ที่ผ่านมาอย่างแม่นยำ แล้วนำมาเปรียบเทียบกับสถานการณ์ปัจจุบัน คนที่ใช้ Si เด่น (เช่น ISTJ, ISFJ) มักสังเกตเห็นความเปลี่ยนแปลงเล็ก ๆ น้อย ๆ ได้ไว รักษามาตรฐาน ธรรมเนียม และความสม่ำเสมอได้ดี และใช้ประสบการณ์ที่พิสูจน์แล้วเป็นฐานสร้างความมั่นคงปลอดภัย'
+                },
+                {
+                    id: 'fn-Se',
+                    code: 'Se',
+                    name: 'Extraverted Sensing (การรับรู้สิ่งเร้าและลงมือทำในปัจจุบัน)',
+                    detail: 'Se คือการตื่นตัวและเชื่อมต่อกับโลกความจริงตรงหน้าแบบเรียลไทม์ผ่านประสาทสัมผัสทั้ง 5 คนที่ใช้ Se เด่น (เช่น ESTP, ESFP) มักสังเกตเห็นโอกาส รายละเอียดบรรยากาศ และจังหวะสถานการณ์ตรงหน้าได้ทันที ปรับตัวและลงมือตอบสนองฉับไว ชอบประสบการณ์จริงที่จับต้องได้ และใช้ชีวิตอยู่กับปัจจุบันอย่างเต็มที่'
+                },
+                {
+                    id: 'fn-Ti',
+                    code: 'Ti',
+                    name: 'Introverted Thinking (ตรรกะและการวิเคราะห์โครงสร้างภายใน)',
+                    detail: 'Ti คือการรื้อแยกวิเคราะห์กลไกและหลักการเบื้องหลังทุกอย่างเพื่อให้เข้าใจอย่างถ่องแท้และสอดคล้องกันในเชิงตรรกะ คนที่ใช้ Ti เด่น (เช่น INTP, ISTP) จะไม่เชื่ออะไรง่าย ๆ เพียงเพราะคนอื่นบอกต่อ แต่ต้องตรวจสอบเหตุผลด้วยตัวเอง หาจุดบกพร่องของระบบเก่ง และเน้นความแม่นยำของหลักการมากกว่ากรอบภายนอก'
+                },
+                {
+                    id: 'fn-Te',
+                    code: 'Te',
+                    name: 'Extraverted Thinking (ตรรกะเชิงระบบและการบริหารผลลัพธ์)',
+                    detail: 'Te คือการจัดระเบียบโลกภายนอก ขั้นตอน ทรัพยากร และตัวชี้วัดให้เกิดประสิทธิภาพและผลลัพธ์ที่เป็นรูปธรรมมากที่สุด คนที่ใช้ Te เด่น (เช่น ENTJ, ESTJ) เก่งในการวางโครงสร้างการทำงาน แบ่งหน้าที่ ตัดสินใจบนข้อเท็จจริงที่วัดผลได้ และผลักดันแผนการให้บรรลุเป้าหมายอย่างชัดเจน'
+                },
+                {
+                    id: 'fn-Fi',
+                    code: 'Fi',
+                    name: 'Introverted Feeling (คุณค่าและความรู้สึกซื่อสัตย์ภายใน)',
+                    detail: 'Fi คือเข็มทิศทางศีลธรรม ค่านิยม และความรู้สึกที่ลึกซึ้งและเป็นตัวของตัวเองสูง คนที่ใช้ Fi เด่น (เช่น INFP, ISFP) ให้ความสำคัญกับความจริงใจ ความซื่อสัตย์ต่อหัวใจตัวเอง และการเคารพความเป็นปัจเจกของผู้อื่น แม้ภายนอกอาจดูสงบไม่แสดงออกมาก แต่ภายในมีความรู้สึกและจุดยืนที่หนักแน่นชัดเจน'
+                },
+                {
+                    id: 'fn-Fe',
+                    code: 'Fe',
+                    name: 'Extraverted Feeling (การรับรู้อารมณ์ส่วนรวมและความกลมเกลียว)',
+                    detail: 'Fe คือความสามารถในการสัมผัสบรรยากาศ ความต้องการ และอารมณ์ของคนรอบข้างได้โดยอัตโนมัติ คนที่ใช้ Fe เด่น (เช่น ENFJ, ESFJ) มักปรับการสื่อสารให้เหมาะกับผู้ฟัง ดูแลเอาใจใส่ความรู้สึกของกลุ่ม ประสานความสัมพันธ์ให้ราบรื่น และสร้างบรรยากาศที่อบอุ่นเป็นมิตรให้ทุกคนรู้สึกสบายใจ'
+                }
+            ];
+            // === PASTE PART 3 BELOW THIS LINE ===
+            // 104 unique questions (13 per Cognitive Function) so 10/20/40/60/100 question tests do not repeat
+            const QUESTION_BANK = [
+                { func: 'Ni', scale: 'ฉันมักมองเห็นภาพรวมในอนาคตหรือแนวโน้มที่กำลังจะเกิดได้จากสัญชาตญาณ', scenario: 'ดูทิศทางโปรเจกต์ใหม่ คุณจะทำอย่างไร?', options: [
+                    { label: 'คาดการณ์ทิศทางระยะยาวและจุดเปลี่ยนสำคัญล่วงหน้า', score: 5 },
+                    { label: 'ระดมไอเดียแตกแขนงหลายแนวทาง', score: 3 },
+                    { label: 'ยึดตามขั้นตอนมาตรฐานเดิม', score: 2 },
+                    { label: 'ทดลองลงมือทำจริงหน้างานทันที', score: 2 }
+                ]},
+                { func: 'Ni', scale: 'เมื่อฟังเรื่องซับซ้อน ฉันมักจับ “แก่นแท้” หรือจุดสำคัญที่สุดได้ก่อนรายละเอียดย่อย', scenario: 'อ่านรายงานยาว 30 หน้า คุณมองหาอะไรก่อน?', options: [
+                    { label: 'บทสรุปแก่นแท้และนัยสำคัญในระยะยาว', score: 5 },
+                    { label: 'รายการไอเดียใหม่ที่ต่อยอดได้', score: 3 },
+                    { label: 'ตัวเลขและข้อเท็จจริงที่ตรวจสอบได้', score: 2 },
+                    { label: 'จุดที่นำไปใช้ปฏิบัติได้ทันที', score: 2 }
+                ]},
+                { func: 'Ni', scale: 'บางครั้งฉันรู้คำตอบหรือทิศทางที่ควรไปในใจ ก่อนที่จะอธิบายเหตุผลออกมาเป็นคำพูดได้ครบ', scenario: 'เพื่อนถามว่าทำไมถึงมั่นใจว่าทางนี้จะเวิร์ก คุณมักรู้สึกอย่างไร?', options: [
+                    { label: 'มันตกผลึกในใจแล้วว่านี่คือทิศทางที่ใช่ที่สุด', score: 5 },
+                    { label: 'มีหลายเหตุผลย่อยที่เชื่อมโยงกันไปเรื่อย ๆ', score: 3 },
+                    { label: 'อิงจากสถิติหรือเคสที่เคยเกิดมาก่อน', score: 2 },
+                    { label: 'ลองทำดูเดี๋ยวก็รู้ผลเอง', score: 2 }
+                ]},
+                { func: 'Ni', scale: 'ฉันชอบวางเป้าหมายระยะยาวและค่อย ๆ เดินหมากให้ไปถึงจุดนั้น', scenario: 'วางแผนชีวิต 3 ปีข้างหน้า คุณเน้นสิ่งใด?', options: [
+                    { label: 'ภาพใหญ่ของตัวตนและทิศทางที่อยากมุ่งไปให้ถึง', score: 5 },
+                    { label: 'เปิดกว้างรับโอกาสใหม่ ๆ ที่อาจโผล่มา', score: 3 },
+                    { label: 'สร้างความมั่นคงและรูทีนที่สม่ำเสมอ', score: 2 },
+                    { label: 'เก็บเกี่ยวประสบการณ์สนุก ๆ ในแต่ละช่วง', score: 2 }
+                ]},
+                { func: 'Ni', scale: 'ฉันมักสังเกต “แพตเทิร์นซ่อนเร้น” ของผู้คนหรือเหตุการณ์ที่เกิดขึ้นซ้ำ ๆ', scenario: 'เห็นคนคนเดิมเจอกับปัญหาเดิมหลายครั้ง คุณมักคิดอย่างไร?', options: [
+                    { label: 'มองเห็นวงจรหรือรากลึกของนิสัยที่ทำให้เกิดซ้ำ', score: 5 },
+                    { label: 'นึกถึงความเป็นไปได้อื่น ๆ ที่เขาอาจลองเปลี่ยน', score: 3 },
+                    { label: 'เทียบกับเหตุการณ์ในอดีตที่เคยเจอ', score: 2 },
+                    { label: 'ดูสถานการณ์ตรงหน้าว่าตอนนี้เกิดอะไรขึ้น', score: 2 }
+                ]},
+                { func: 'Ni', scale: 'ฉันไม่ค่อยชอบปล่อยให้ชีวิตล่องลอยไร้ทิศทางนานเกินไป', scenario: 'ช่วงว่างยาว ๆ ที่ไม่มีเป้าหมายชัด คุณมักทำอะไร?', options: [
+                    { label: 'ทบทวนทิศทางชีวิตและตั้งเข็มทิศใหม่ให้ตัวเอง', score: 5 },
+                    { label: 'หาเรื่องน่าสนใจหรือไอเดียใหม่ ๆ มาคิดเล่น', score: 3 },
+                    { label: 'จัดระเบียบของและกิจวัตรประจำวันให้เข้าที่', score: 2 },
+                    { label: 'ออกไปเที่ยวหรือทำกิจกรรมที่อยากทำตอนนั้น', score: 2 }
+                ]},
+                { func: 'Ni', scale: 'คำพูดหรือการกระทำเล็ก ๆ ของคนอื่นมักทำให้ฉันเดาเจตนาเบื้องหลังได้', scenario: 'คู่สนทนาพูดอ้อม ๆ คุณมักจับสิ่งใดได้ไว?', options: [
+                    { label: 'นัยสำคัญหรือความตั้งใจที่ซ่อนอยู่ใต้คำพูดนั้น', score: 5 },
+                    { label: 'ความเป็นไปได้หลายอย่างที่เขาอาจหมายถึง', score: 3 },
+                    { label: 'คำพูดตรง ๆ ที่เขาเคยพูดไว้ก่อนหน้า', score: 2 },
+                    { label: 'สีหน้า ท่าทาง และน้ำเสียงในตอนนั้น', score: 2 }
+                ]},
+                { func: 'Ni', scale: 'ฉันชอบตกผลึกความคิดให้เหลือ “หลักการเดียวที่คมชัด” มากกว่าสะสมข้อมูลกองโต', scenario: 'หลังเรียนคอร์สหรืออ่านหนังสือจบ คุณสรุปอย่างไร?', options: [
+                    { label: 'กลั่นออกมาเป็นข้อคิดหลักที่ตกผลึกที่สุดเพียงไม่กี่ข้อ', score: 5 },
+                    { label: 'เชื่อมโยงไปสู่ไอเดียใหม่ ๆ นอกเรื่อง', score: 3 },
+                    { label: 'จดสรุปรายละเอียดและหัวข้อให้ครบถ้วน', score: 2 },
+                    { label: 'เลือกจุดที่ลองเอาไปใช้จริงได้ทันที', score: 2 }
+                ]},
+                { func: 'Ni', scale: 'ฉันมักมองเห็นผลลัพธ์ปลายทางก่อนเริ่มลงมือทำเสมอ', scenario: 'ก่อนเริ่มงานชิ้นสำคัญ คุณนึกถึงสิ่งใดก่อน?', options: [
+                    { label: 'ภาพความสำเร็จหรือจุดจบที่อยากให้เกิดขึ้นจริง', score: 5 },
+                    { label: 'วิธีทำหลายแบบที่อาจเกิดขึ้นระหว่างทาง', score: 3 },
+                    { label: 'ขั้นตอนมาตรฐานที่ต้องทำตามลำดับ', score: 2 },
+                    { label: 'อุปกรณ์หรือสถานการณ์ตรงหน้าที่จะเริ่มทำ', score: 2 }
+                ]},
+                { func: 'Ni', scale: 'ฉันชอบความลึกซึ้งและการเข้าใจความหมายเบื้องหลังมากกว่าแค่ผิวเผิน', scenario: 'ดูหนังหรือซีรีส์จบ คุณมักติดใจสิ่งใด?', options: [
+                    { label: 'สารหลักและมุมมองชีวิตที่ผู้สร้างต้องการสื่อ', score: 5 },
+                    { label: 'ทฤษฎีหรือพล็อตต่อยอดที่น่าสนใจ', score: 3 },
+                    { label: 'รายละเอียดเนื้อเรื่องและความสมเหตุสมผลของปม', score: 2 },
+                    { label: 'ฉากแอ็กชัน บรรยากาศ และอารมณ์ขณะรับชม', score: 2 }
+                ]},
+                { func: 'Ni', scale: 'ฉันมักรู้สึกว่าตัวเองมองเห็น “ภาพที่ใหญ่กว่า” ในสถานการณ์ที่คนอื่นกำลังวุ่นวาย', scenario: 'ทีมกำลังถกเถียงกันวุ่นวาย คุณมักทำหน้าที่ใด?', options: [
+                    { label: 'ชี้ให้เห็นภาพรวมและจุดหมายที่แท้จริงของเรื่องนี้', score: 5 },
+                    { label: 'เสนอทางออกใหม่ ๆ ที่พลิกมุมมอง', score: 3 },
+                    { label: 'ย้ำกฎเกณฑ์หรือข้อมูลที่เคยตกลงกันไว้', score: 2 },
+                    { label: 'ลงมือแก้จุดที่ติดขัดตรงหน้าทันที', score: 2 }
+                ]},
+                { func: 'Ni', scale: 'ฉันชอบใช้เวลาเงียบ ๆ เพื่อจัดเรียงความคิดและวิสัยทัศน์ของตัวเอง', scenario: 'เมื่อรู้สึกสมองล้า คุณฟื้นฟูพลังอย่างไร?', options: [
+                    { label: 'อยู่เงียบ ๆ คนเดียวเพื่อทบทวนและตกผลึกความคิด', score: 5 },
+                    { label: 'อ่านหรือดูอะไรที่เปิดมุมมองใหม่ ๆ แบบเบาสมอง', score: 3 },
+                    { label: 'พักผ่อนในบรรยากาศคุ้นเคยสบาย ๆ ตามปกติ', score: 2 },
+                    { label: 'ออกไปเปลี่ยนบรรยากาศหรือทำกิจกรรมข้างนอก', score: 2 }
+                ]},
+                { func: 'Ni', scale: 'การคาดเดาแนวโน้มล่วงหน้าช่วยให้ฉันเตรียมพร้อมได้ก่อนใคร', scenario: 'เห็นกระแสหรือเทรนด์เริ่มก่อตัว คุณมักทำอย่างไร?', options: [
+                    { label: 'ประเมินทิศทางล่วงหน้าว่าเทรนด์นี้จะไปทางไหนต่อ', score: 5 },
+                    { label: 'คิดต่อว่าเอาไปผสมกับไอเดียอะไรได้บ้าง', score: 3 },
+                    { label: 'รอดูผลลัพธ์ที่ชัดเจนก่อนค่อยปรับตัว', score: 2 },
+                    { label: 'ลองเล่นหรือทดลองทันทีที่เห็น', score: 2 }
+                ]},
+
+                { func: 'Ne', scale: 'ไอเดียใหม่ ๆ ผุดขึ้นมาในหัวฉันตลอดเวลา', scenario: 'เมื่อได้โจทย์ใหม่ คุณมักทำอะไรก่อน?', options: [
+                    { label: 'คิดไอเดียและมุมมองใหม่ ๆ แตกแขนงหลายทาง', score: 5 },
+                    { label: 'วิเคราะห์โครงสร้างและเหตุผลของโจทย์', score: 3 },
+                    { label: 'ค้นหาวิธีที่เคยได้ผลในอดีต', score: 2 },
+                    { label: 'เลือกทิศทางหลักที่มองเห็นอนาคตชัดที่สุด', score: 2 }
+                ]},
+                { func: 'Ne', scale: 'ฉันชอบเชื่อมโยงเรื่องที่ดูไม่เกี่ยวข้องกันเข้าด้วยกันเพื่อสร้างมุมมองใหม่', scenario: 'เห็นของใช้ธรรมดาชิ้นหนึ่ง คุณมักนึกถึงอะไร?', options: [
+                    { label: 'ไอเดียการนำไปใช้ในบริบทใหม่ที่คาดไม่ถึง', score: 5 },
+                    { label: 'กลไกการทำงานของชิ้นส่วนต่าง ๆ', score: 3 },
+                    { label: 'ความทรงจำหรือการใช้งานแบบเดิมที่คุ้นเคย', score: 2 },
+                    { label: 'ความรู้สึกหรือความสวยงามที่สัมผัสได้ตอนนี้', score: 2 }
+                ]},
+                { func: 'Ne', scale: 'ฉันรู้สึกตื่นเต้นกับ “ความเป็นไปได้ใหม่ ๆ” มากกว่าการทำอะไรซ้ำแบบเดิม', scenario: 'มีสองตัวเลือกคือทำโปรเจกต์เดิมที่มั่นคง กับเริ่มโปรเจกต์ใหม่ที่ยังไม่เคยทำ คุณเอนเอียงไปทางไหน?', options: [
+                    { label: 'อยากลองของใหม่ที่เปิดโอกาสและความตื่นเต้นมากกว่า', score: 5 },
+                    { label: 'ขอดูก่อนว่าแนวคิดไหนสมเหตุสมผลกว่า', score: 3 },
+                    { label: 'เลือกสิ่งที่มั่นคงและเคยทำสำเร็จมาแล้ว', score: 2 },
+                    { label: 'เลือกสิ่งที่ลงมือทำได้ไวและเห็นผลทันตา', score: 2 }
+                ]},
+                { func: 'Ne', scale: 'ในวงสนทนา ฉันมักพาบทสนทนาแตกแขนงไปสู่เรื่องน่าสนใจหลาย ๆ เรื่อง', scenario: 'คุยกับเพื่อนเรื่องอาหาร คุณมักต่อยอดไปทางไหน?', options: [
+                    { label: 'โยงไปเรื่องวัฒนธรรม แปลกใหม่ หรือไอเดียทำร้าน', score: 5 },
+                    { label: 'วิเคราะห์เรื่องโภชนาการหรือต้นทุน', score: 3 },
+                    { label: 'เล่าถึงร้านประจำที่ชอบกินบ่อย ๆ', score: 2 },
+                    { label: 'ชวนไปลองกินร้านเด็ดใกล้ ๆ เดี๋ยวนี้เลย', score: 2 }
+                ]},
+                { func: 'Ne', scale: 'ฉันมักมองเห็น “ทางเลือกสำรอง” หรือทางออกหลายแบบเสมอเมื่อเจอทางตัน', scenario: 'แผนหลักเกิดสะดุดกลางคัน คุณมักทำอย่างไร?', options: [
+                    { label: 'คิดแผนทางเลือกใหม่ ๆ ขึ้นมาทดแทนได้หลายทาง', score: 5 },
+                    { label: 'รื้อเหตุผลดูว่าจุดไหนในแผนที่ผิดพลาด', score: 3 },
+                    { label: 'กลับไปใช้แนวทางเดิมที่เคยแก้ปัญหาได้', score: 2 },
+                    { label: 'ปรับตัวรับมือหน้างานเฉพาะหน้าทันที', score: 2 }
+                ]},
+                { func: 'Ne', scale: 'ฉันชอบตั้งคำถามว่า “ทำไมต้องทำแบบนี้?” และลองคิดมุมกลับเสมอ', scenario: 'มีคนบอกว่า “กฎนี้ทำสืบต่อกันมานานแล้ว” คุณมักคิดอย่างไร?', options: [
+                    { label: 'ลองตั้งคำถามว่ามีวิธีอื่นที่ดีกว่าหรือทันสมัยกว่าไหม', score: 5 },
+                    { label: 'ตรวจสอบตรรกะว่ากฎนี้ยังสมเหตุสมผลอยู่หรือเปล่า', score: 3 },
+                    { label: 'เคารพและทำตามไปก่อนเพราะมีที่มา', score: 2 },
+                    { label: 'ดูว่าหน้างานจริงทำแล้วติดขัดตรงไหนไหม', score: 2 }
+                ]},
+                { func: 'Ne', scale: 'บางครั้งฉันมีไอเดียเยอะจนเลือกไม่ถูกว่าจะเริ่มจากอันไหนก่อน', scenario: 'เวลาคิดงานสร้างสรรค์ คุณมักเจอปัญหาใดบ่อย?', options: [
+                    { label: 'ไอเดียพุ่งเยอะเกินไปจนแตกแขนงหลายทาง', score: 5 },
+                    { label: 'วิเคราะห์รายละเอียดปลีกย่อยจนใช้เวลาคิดนาน', score: 3 },
+                    { label: 'กังวลว่าอาจไม่ตรงกับมาตรฐานเดิม', score: 2 },
+                    { label: 'เบื่อง่ายถ้าต้องนั่งคิดนานโดยไม่ได้ลงมือ', score: 2 }
+                ]},
+                { func: 'Ne', scale: 'ฉันชอบระดมความคิด (Brainstorm) ที่เปิดกว้างไม่ปิดกั้นความเป็นไปได้', scenario: 'อยู่ในที่ประชุมระดมไอเดีย คุณชอบบรรยากาศแบบไหน?', options: [
+                    { label: 'โยนไอเดียอิสระ แปลกใหม่ และต่อยอดกันไปเรื่อย ๆ', score: 5 },
+                    { label: 'ถกเถียงหาเหตุผลและโครงสร้างที่ชัดเจน', score: 3 },
+                    { label: 'สรุปแนวทางที่ทำได้จริงและมีข้อมูลรองรับ', score: 2 },
+                    { label: 'ทดลองทำต้นแบบเล็ก ๆ ดูผลจริง', score: 2 }
+                ]},
+                { func: 'Ne', scale: 'ฉันมองเห็น “โอกาสซ่อนเร้น” ในสถานการณ์ที่คนอื่นอาจมองว่าธรรมดา', scenario: 'เจอปัญหาในชีวิตประจำวัน คุณมักมองเห็นอะไร?', options: [
+                    { label: 'ช่องทางสร้างสรรค์หรือนวัตกรรมใหม่จากปัญหานั้น', score: 5 },
+                    { label: 'จุดบกพร่องของระบบที่ควรปรับปรุง', score: 3 },
+                    { label: 'วิธีแก้ไขที่เคยได้ผลในอดีต', score: 2 },
+                    { label: 'วิธีรับมือเฉพาะหน้าให้ผ่านไปได้ไว', score: 2 }
+                ]},
+                { func: 'Ne', scale: 'ฉันมักเบื่อกับกิจวัตรที่ซ้ำซากจำเจทุกวันโดยไม่มีอะไรแปลกใหม่เลย', scenario: 'ทำงานเดิมซ้ำ ๆ ทุกวันเป็นเดือน คุณรู้สึกอย่างไร?', options: [
+                    { label: 'อยากหาความแปลกใหม่หรือมุมมองใหม่มาเติมสีสัน', score: 5 },
+                    { label: 'เริ่มคิดหาวิธีปรับระบบให้ฉลาดขึ้น', score: 3 },
+                    { label: 'รู้สึกสบายใจเพราะคุ้นเคยและควบคุมได้', score: 2 },
+                    { label: 'อยากเปลี่ยนไปทำกิจกรรมที่ขยับตัวหรือเจอคน', score: 2 }
+                ]},
+                { func: 'Ne', scale: 'ฉันชอบสำรวจแนวคิด แฟนตาซี หรือทฤษฎีที่อยู่นอกกรอบปัจจุบัน', scenario: 'เวลาว่างคุณมักสนใจเรื่องแบบไหน?', options: [
+                    { label: 'ทฤษฎีแปลกใหม่ โลกสมมติ หรือความเป็นไปได้อนาคต', score: 5 },
+                    { label: 'กลไก วิทยาศาสตร์ หรือเหตุผลเบื้องหลังเรื่องต่าง ๆ', score: 3 },
+                    { label: 'เรื่องเล่า ประวัติศาสตร์ หรือสิ่งที่คุ้นเคย', score: 2 },
+                    { label: 'งานอดิเรก กีฬา หรือสิ่งที่สัมผัสได้จริง', score: 2 }
+                ]},
+                { func: 'Ne', scale: 'การพูดคุยกับคนที่คิดต่างออกไปช่วยจุดประกายความคิดให้ฉันได้ดีมาก', scenario: 'เจอคนที่มุมมองตรงข้ามกับคุณ คุณมักรู้สึกอย่างไร?', options: [
+                    { label: 'สนุกที่ได้เห็นมุมมองใหม่ที่ไม่เคยคิดมาก่อน', score: 5 },
+                    { label: 'อยากแลกเปลี่ยนเหตุผลเพื่อทดสอบตรรกะ', score: 3 },
+                    { label: 'รอดูข้อเท็จจริงและพฤติกรรมจริงของเขา', score: 2 },
+                    { label: 'คุยกันแบบสบาย ๆ ตามบรรยากาศตรงหน้า', score: 2 }
+                ]},
+                { func: 'Ne', scale: 'ฉันมักเห็น “หลายตอนจบ” หรือหลายทิศทางที่เรื่องราวอาจดำเนินไปได้', scenario: 'ฟังเพื่อนเล่าเรื่องค้างคา คุณมักทำอะไร?', options: [
+                    { label: 'คาดเดาความเป็นไปได้หลายแบบที่อาจเกิดขึ้นต่อ', score: 5 },
+                    { label: 'วิเคราะห์สาเหตุและผลลัพธ์เชิงเหตุผล', score: 3 },
+                    { label: 'เทียบกับเหตุการณ์คล้าย ๆ กันที่เคยเจอ', score: 2 },
+                    { label: 'ถามว่าตอนนี้เจ้าตัวรู้สึกและทำอะไรอยู่', score: 2 }
+                ]},
+
+                { func: 'Si', scale: 'ฉันจำรายละเอียดและเหตุการณ์ในอดีตได้แม่น และนำมาเปรียบเทียบกับปัจจุบัน', scenario: 'เจอสถานการณ์คล้ายอดีต คุณมักทำอย่างไร?', options: [
+                    { label: 'นึกถึงประสบการณ์เดิมและวิธีที่เคยได้ผลมาเปรียบเทียบ', score: 5 },
+                    { label: 'มองหาแนวทางใหม่ที่ไม่เหมือนเดิม', score: 2 },
+                    { label: 'วิเคราะห์โครงสร้างเหตุผลปัจจุบัน', score: 3 },
+                    { label: 'ดูความรู้สึกของคนรอบข้าง', score: 2 }
+                ]},
+                { func: 'Si', scale: 'ฉันให้ความสำคัญกับความสม่ำเสมอ ความน่าเชื่อถือ และมาตรฐานที่คุ้นเคย', scenario: 'เลือกใช้บริการหรือร้านค้า คุณมักยึดสิ่งใด?', options: [
+                    { label: 'ร้านหรือบริการที่เคยใช้แล้วประทับใจและมาตรฐานคงที่', score: 5 },
+                    { label: 'ร้านเปิดใหม่ที่ดูน่าตื่นเต้นและมีลูกเล่น', score: 2 },
+                    { label: 'ความคุ้มค่าและเหตุผลเชิงเปรียบเทียบ', score: 3 },
+                    { label: 'บรรยากาศกระแสหรือความรู้สึกตอนนั้น', score: 2 }
+                ]},
+                { func: 'Si', scale: 'ฉันมักสังเกตเห็นความเปลี่ยนแปลงเล็ก ๆ น้อย ๆ ในสิ่งแวดล้อมรอบตัวได้ไว', scenario: 'ของในห้องถูกย้ายตำแหน่งเพียงเล็กน้อย คุณมักเป็นคนแรกที่สังเกตไหม?', options: [
+                    { label: 'ใช่ มักจำรายละเอียดเดิมได้และรู้ทันทีว่าเปลี่ยนไป', score: 5 },
+                    { label: 'ไม่ค่อยสังเกตเพราะมัวคิดเรื่องอื่นอยู่', score: 2 },
+                    { label: 'สังเกตถ้ามันกระทบต่อการใช้งาน', score: 3 },
+                    { label: 'สังเกตถ้ามันโดดเด่นสะดุดตาในตอนนั้น', score: 2 }
+                ]},
+                { func: 'Si', scale: 'ประสบการณ์ตรงและบทเรียนในอดีตเป็นเข็มทิศสำคัญในการตัดสินใจของฉัน', scenario: 'ก่อนตัดสินใจเรื่องสำคัญ คุณมักนึกถึงอะไร?', options: [
+                    { label: 'บทเรียนและประสบการณ์ที่เคยผ่านมาด้วยตัวเอง', score: 5 },
+                    { label: 'โอกาสใหม่ ๆ ที่ยังไม่เคยลอง', score: 2 },
+                    { label: 'หลักการและเหตุผลที่เป็นกลาง', score: 3 },
+                    { label: 'ความรู้สึกของคนที่เกี่ยวข้อง', score: 2 }
+                ]},
+                { func: 'Si', scale: 'ฉันชอบมีกิจวัตรหรือตารางเวลาที่ชัดเจนช่วยให้ชีวิตไม่วุ่นวาย', scenario: 'วันทำงานทั่วไป คุณชอบแบบไหนมากกว่า?', options: [
+                    { label: 'มีลำดับขั้นตอนและกิจวัตรชัดเจนทำได้ต่อเนื่อง', score: 5 },
+                    { label: 'ยืดหยุ่นเปลี่ยนไปตามไอเดียและสถานการณ์', score: 2 },
+                    { label: 'เน้นประสิทธิภาพและเป้าหมายเป็นหลัก', score: 3 },
+                    { label: 'เน้นความไหลลื่นและไม่เครียดกับคนรอบข้าง', score: 2 }
+                ]},
+                { func: 'Si', scale: 'ฉันมักจำคำพูด รายละเอียดเล็กน้อย หรือเรื่องราวในอดีตของคนใกล้ตัวได้แม่น', scenario: 'เพื่อนเล่าเรื่องที่เคยเกิดเมื่อหลายปีก่อน คุณมักเป็นคนจำรายละเอียดได้ใช่ไหม?', options: [
+                    { label: 'ใช่ จำรายละเอียดและบริบทในอดีตได้ค่อนข้างแม่น', score: 5 },
+                    { label: 'จำได้แค่ภาพรวมหรือความรู้สึกคร่าว ๆ', score: 2 },
+                    { label: 'จำจุดที่เป็นเหตุเป็นผลหรือข้อสรุปสำคัญ', score: 3 },
+                    { label: 'จำบรรยากาศและอารมณ์ร่วมในตอนนั้นได้ชัด', score: 2 }
+                ]},
+                { func: 'Si', scale: 'ฉันเคารพประเพณี ธรรมเนียม หรือวิธีปฏิบัติที่ดีงามที่สืบทอดกันมา', scenario: 'ในงานสำคัญหรือเทศกาล คุณมักรู้สึกอย่างไร?', options: [
+                    { label: 'อบอุ่นและให้คุณค่ากับธรรมเนียมและความทรงจำร่วมกัน', score: 5 },
+                    { label: 'อยากลองปรับเปลี่ยนรูปแบบให้สดใหม่ขึ้น', score: 2 },
+                    { label: 'ดูว่าขั้นตอนไหนทำแล้วราบรื่นและมีประสิทธิภาพ', score: 3 },
+                    { label: 'โฟกัสให้ทุกคนสนุกและกลมเกลียวกัน', score: 2 }
+                ]},
+                { func: 'Si', scale: 'ฉันมักระมัดระวังกับวิธีใหม่ที่ยังไม่ผ่านการทดสอบจริง', scenario: 'มีคนเสนอวิธีทำงานแบบใหม่เอี่ยมที่ยังไม่เคยมีใครใช้ คุณคิดอย่างไร?', options: [
+                    { label: 'ขอรอดูความเสถียรและผลลัพธ์จริงก่อนค่อยเปลี่ยน', score: 5 },
+                    { label: 'อยากลองทันทีเพราะดูน่าตื่นเต้นและทันสมัย', score: 2 },
+                    { label: 'ขอดูเหตุผลและโครงสร้างของวิธีใหม่ให้ชัดก่อน', score: 3 },
+                    { label: 'ดูว่าคนอื่นในทีมรู้สึกอย่างไรกับวิธีนี้', score: 2 }
+                ]},
+                { func: 'Si', scale: 'ฉันชอบเก็บของหรือบันทึกข้อมูลที่เป็นระเบียบเพื่อกลับมาอ้างอิงได้ง่าย', scenario: 'เวลาทำงานหรือเรียน คุณมักจัดการไฟล์/โน้ตอย่างไร?', options: [
+                    { label: 'จัดหมวดหมู่เก็บเป็นระบบให้ค้นย้อนหลังได้ง่าย', score: 5 },
+                    { label: 'จดกระจัดกระจายตามไอเดียที่ผุดขึ้นมา', score: 2 },
+                    { label: 'สรุปเป็นโครงสร้างหัวข้อชัดเจน', score: 3 },
+                    { label: 'เน้นจดจุดที่สำคัญต่อการสื่อสารหรือทำต่อ', score: 2 }
+                ]},
+                { func: 'Si', scale: 'ความมั่นคงและปลอดภัยในชีวิตเป็นสิ่งที่ฉันให้ความสำคัญมาก', scenario: 'เวลาเลือกงานหรือวางแผนการเงิน คุณเน้นอะไร?', options: [
+                    { label: 'ความมั่นคง ความแน่นอน และฐานที่พึ่งพิงได้', score: 5 },
+                    { label: 'โอกาสเติบโตแบบก้าวกระโดดและความท้าทาย', score: 2 },
+                    { label: 'ผลตอบแทนที่สมเหตุสมผลและประสิทธิภาพ', score: 3 },
+                    { label: 'ความสบายใจและสภาพแวดล้อมที่ดีต่อใจ', score: 2 }
+                ]},
+                { func: 'Si', scale: 'ฉันมักเปรียบเทียบประสบการณ์ปัจจุบันกับมาตรฐานที่ฉันเคยคุ้นเคย', scenario: 'ไปพักโรงแรมหรือกินอาหารที่ใหม่ คุณมักเทียบกับอะไร?', options: [
+                    { label: 'เทียบกับมาตรฐานและประสบการณ์เดิมที่เคยเจอ', score: 5 },
+                    { label: 'มองหาความแปลกใหม่ที่ไม่เหมือนที่ไหน', score: 2 },
+                    { label: 'เทียบความคุ้มค่ากับราคาที่จ่ายไป', score: 3 },
+                    { label: 'ดูว่าฟีลลิ่งตอนนั้นดีและน่าประทับใจไหม', score: 2 }
+                ]},
+                { func: 'Si', scale: 'การทำตามขั้นตอนที่พิสูจน์แล้วช่วยให้ฉันทำงานผิดพลาดน้อยลง', scenario: 'เมื่อต้องทำงานที่มีความเสี่ยงสูง คุณเลือกทำอย่างไร?', options: [
+                    { label: 'ทำตามเช็กลิสต์และขั้นตอนมาตรฐานที่เคยใช้ได้ผล', score: 5 },
+                    { label: 'คิดวิธีแก้เกมแบบพลิกแพลง', score: 2 },
+                    { label: 'วิเคราะห์ปัจจัยเสี่ยงและตรรกะทั้งหมด', score: 3 },
+                    { label: 'ปรึกษาและประสานกับคนรอบข้างให้รอบคอบ', score: 2 }
+                ]},
+                { func: 'Si', scale: 'ฉันมักหวนนึกถึงช่วงเวลาดี ๆ ในอดีตเพื่อเติมกำลังใจให้ตัวเอง', scenario: 'เวลาเจอช่วงเวลาที่ยากลำบาก คุณมักทำอย่างไร?', options: [
+                    { label: 'นึกถึงช่วงเวลาที่เคยผ่านพ้นมาได้และความทรงจำดี ๆ', score: 5 },
+                    { label: 'มองหาความหวังและโอกาสใหม่ ๆ ในอนาคต', score: 2 },
+                    { label: 'แยกแยะปัญหาและหาทางออกอย่างเป็นเหตุเป็นผล', score: 3 },
+                    { label: 'พูดคุยระบายหรือขอแรงใจจากคนใกล้ตัว', score: 2 }
+                ]},
+
+                { func: 'Se', scale: 'ฉันอยู่กับปัจจุบันได้ดี รับรู้สิ่งเร้ารอบตัวไว และชอบลงมือทำจริง', scenario: 'เกิดเหตุการณ์ฉับพลันตรงหน้า คุณตอบสนองอย่างไร?', options: [
+                    { label: 'ตอบสนองและลงมือจัดการสถานการณ์ตรงหน้าได้ทันที', score: 5 },
+                    { label: 'หยุดคิดวิเคราะห์เหตุผลก่อนค่อยขยับ', score: 2 },
+                    { label: 'นึกถึงประสบการณ์คล้ายกันในอดีต', score: 2 },
+                    { label: 'คาดการณ์ผลกระทบระยะยาว', score: 2 }
+                ]},
+                { func: 'Se', scale: 'ฉันชอบเรียนรู้จากการลงมือทำและสัมผัสประสบการณ์จริงมากกว่าอ่านทฤษฎีอย่างเดียว', scenario: 'ได้อุปกรณ์หรือแอปใหม่ คุณมักเริ่มใช้อย่างไร?', options: [
+                    { label: 'กดเล่น ลองใช้งานจริงหน้างานทันที', score: 5 },
+                    { label: 'ศึกษาหลักการและคู่มือให้เข้าใจก่อน', score: 2 },
+                    { label: 'เทียบกับวิธีใช้ของเครื่องเดิมที่คุ้นเคย', score: 2 },
+                    { label: 'ดูว่าฟีเจอร์นี้ช่วยต่อยอดไอเดียอะไรได้บ้าง', score: 3 }
+                ]},
+                { func: 'Se', scale: 'ฉันไวต่อรายละเอียดทางประสาทสัมผัส เช่น แสง สี เสียง กลิ่น และบรรยากาศรอบตัว', scenario: 'เดินเข้าคาเฟ่หรือสถานที่ใหม่ คุณรับรู้สิ่งใดก่อน?', options: [
+                    { label: 'บรรยากาศ แสงไฟ เสียงเพลง และสิ่งรอบตัวในตอนนั้น', score: 5 },
+                    { label: 'ไอเดียหรือแรงบันดาลใจที่ผุดขึ้นในหัว', score: 2 },
+                    { label: 'ความคุ้นเคยหรือเทียบกับที่อื่นที่เคยไป', score: 2 },
+                    { label: 'ภาพรวมหรือความหมายของสถานที่นั้น', score: 2 }
+                ]},
+                { func: 'Se', scale: 'ฉันชอบความท้าทายแบบเรียลไทม์และสถานการณ์ที่ต้องตัดสินใจไว', scenario: 'เกมหรือกิจกรรมแบบไหนที่ทำให้คุณตื่นตัวที่สุด?', options: [
+                    { label: 'กิจกรรมที่ต้องใช้ไหวพริบและการตอบสนองฉับไวตรงหน้า', score: 5 },
+                    { label: 'เกมวางแผนกลยุทธ์ระยะยาวที่ซับซ้อน', score: 2 },
+                    { label: 'เกมที่อาศัยความจำและทักษะที่ฝึกฝนมา', score: 2 },
+                    { label: 'เกมที่ใช้จินตนาการและการคิดนอกกรอบ', score: 3 }
+                ]},
+                { func: 'Se', scale: 'ฉันมักไม่ชอบรออะไรนาน ๆ เมื่อพร้อมแล้วอยากลงมือทำเลย', scenario: 'ตัดสินใจจะทำบางอย่างได้แล้ว คุณมักทำอย่างไร?', options: [
+                    { label: 'ลงมือทำทันทีไม่รอให้เสียจังหวะ', score: 5 },
+                    { label: 'วางแผนและเตรียมการให้รอบคอบก่อน', score: 2 },
+                    { label: 'ตรวจเช็กความพร้อมและเงื่อนไขเดิมให้ครบ', score: 2 },
+                    { label: 'คิดทบทวนภาพรวมและทางเลือกเพิ่มเติม', score: 2 }
+                ]},
+                { func: 'Se', scale: 'ฉันชอบใช้ชีวิตให้เต็มที่กับสิ่งที่อยู่ตรงหน้าในแต่ละวัน', scenario: 'วันหยุดสุดสัปดาห์ คุณมักอยากทำอะไร?', options: [
+                    { label: 'ออกไปสัมผัสประสบการณ์ใหม่ ๆ เคลื่อนไหว หรือเที่ยว', score: 5 },
+                    { label: 'ใช้เวลาคิดไอเดียหรืออ่านเรื่องที่สนใจ', score: 2 },
+                    { label: 'พักผ่อนอยู่กับที่และจัดการธุระส่วนตัวตามปกติ', score: 2 },
+                    { label: 'วางแผนอนาคตหรือโปรเจกต์ส่วนตัว', score: 2 }
+                ]},
+                { func: 'Se', scale: 'ฉันมักสังเกตเห็นโอกาสหรือช่องว่างในสถานการณ์ปัจจุบันได้รวดเร็ว', scenario: 'อยู่ในเหตุการณ์ที่กำลังดำเนินอยู่ คุณมักจับจุดได้ไวเรื่องใด?', options: [
+                    { label: 'จังหวะและโอกาสที่เกิดขึ้นสด ๆ ตรงหน้า', score: 5 },
+                    { label: 'แนวโน้มที่จะส่งผลในอีกหลายเดือนข้างหน้า', score: 2 },
+                    { label: 'ความสอดคล้องกับสิ่งที่เคยทำมา', score: 2 },
+                    { label: 'ความรู้สึกหรืออารมณ์ของคนรอบข้าง', score: 2 }
+                ]},
+                { func: 'Se', scale: 'ฉันปรับตัวเข้ากับสถานการณ์เฉพาะหน้าได้ดีแม้ไม่มีแผนเตรียมไว้ล่วงหน้า', scenario: 'ทริปเดินทางเกิดเปลี่ยนแผนกะทันหันกลางทาง คุณรู้สึกอย่างไร?', options: [
+                    { label: 'พร้อมลุยและปรับตัวตามสถานการณ์ตรงหน้าได้สบาย', score: 5 },
+                    { label: 'รู้สึกหงุดหงิดเพราะแผนที่วางไว้คลาดเคลื่อน', score: 2 },
+                    { label: 'อยากกลับไปใช้แผนเดิมที่มั่นใจกว่า', score: 2 },
+                    { label: 'มองหาไอเดียใหม่ ๆ มาแทนที่แผนเดิม', score: 3 }
+                ]},
+                { func: 'Se', scale: 'ฉันชอบความชัดเจนที่เป็นรูปธรรมมากกว่าคำพูดนามธรรมที่จับต้องไม่ได้', scenario: 'เวลาฟังคนอธิบายเรื่องใด คุณชอบแบบไหน?', options: [
+                    { label: 'ยกตัวอย่างจริงและเห็นภาพชัดเจนตรงหน้า', score: 5 },
+                    { label: 'อธิบายหลักการและทฤษฎีเบื้องหลังให้ครบ', score: 2 },
+                    { label: 'อ้างอิงประสบการณ์หรือข้อมูลที่เคยผ่านมา', score: 2 },
+                    { label: 'ชวนจินตนาการถึงความเป็นไปได้ใหม่ ๆ', score: 3 }
+                ]},
+                { func: 'Se', scale: 'ฉันมักมีพลังงานสูงเมื่อได้ลงมือปฏิบัติหรือเคลื่อนไหว', scenario: 'เมื่อต้องแก้ปัญหาที่ค้างคามานาน คุณมักอยากทำอะไร?', options: [
+                    { label: 'ลงมือขยับทำจริงสักอย่างเพื่อปลุกบรรยากาศนิ่ง ๆ', score: 5 },
+                    { label: 'นั่งวิเคราะห์หาต้นตอของปัญหาให้กระจ่าง', score: 2 },
+                    { label: 'ทบทวนขั้นตอนที่เคยทำแล้วติดขัด', score: 2 },
+                    { label: 'คิดมุมมองใหม่ ๆ เพื่อหาทางออก', score: 3 }
+                ]},
+                { func: 'Se', scale: 'ฉันสังเกตภาษาท่าทาง สีหน้า และพฤติกรรมตรงหน้าของคนอื่นได้ไว', scenario: 'คุยกับคนอื่น คุณมักสังเกตอะไรได้ชัด?', options: [
+                    { label: 'ท่าทาง สีหน้า การเคลื่อนไหว และปฏิกิริยาตรงหน้า', score: 5 },
+                    { label: 'เจตนาลึก ๆ หรือความหมายแฝงในระยะยาว', score: 2 },
+                    { label: 'คำพูดและเรื่องราวที่เขาเคยเล่ามาก่อน', score: 2 },
+                    { label: 'ความรู้สึกหรืออารมณ์ร่วมของบรรยากาศรอบข้าง', score: 3 }
+                ]},
+                { func: 'Se', scale: 'ฉันสนุกกับการทดลองสิ่งใหม่ ๆ ที่ให้ประสบการณ์ตรง', scenario: 'เจอเมนูแปลกใหม่หรือกิจกรรมท้าทาย คุณมักทำอย่างไร?', options: [
+                    { label: 'กล้าลองชิมหรือลองทำเพื่อสัมผัสด้วยตัวเอง', score: 5 },
+                    { label: 'คิดก่อนว่าคุ้มค่าหรือสมเหตุสมผลไหม', score: 2 },
+                    { label: 'ดูรีวิวหรือประสบการณ์คนอื่นก่อน', score: 2 },
+                    { label: 'นึกถึงไอเดียต่อยอดสนุก ๆ จากสิ่งนั้น', score: 3 }
+                ]},
+                { func: 'Se', scale: 'ฉันมักตัดสินใจได้ไวเมื่อเห็นสถานการณ์จริงตรงหน้า', scenario: 'เมื่อสถานการณ์เปลี่ยนไปอย่างรวดเร็ว คุณมักทำอย่างไร?', options: [
+                    { label: 'อ่านสถานการณ์ตรงหน้าแล้วตัดสินใจขยับทันที', score: 5 },
+                    { label: 'หยุดประเมินภาพรวมระยะยาวก่อน', score: 2 },
+                    { label: 'ยึดหลักการและระเบียบที่ตั้งไว้', score: 2 },
+                    { label: 'คิดหาทางเลือกใหม่ ๆ หลายทาง', score: 3 }
+                ]},
+
+                { func: 'Ti', scale: 'ฉันต้องเข้าใจหลักการหรือเหตุผลเบื้องหลังให้ชัดก่อน จึงจะยอมรับหรือทำตาม', scenario: 'เมื่อมีคนบอกวิธีทำสิ่งใด คุณมักจะ...', options: [
+                    { label: 'ถามหรือวิเคราะห์ว่าทำไมต้องทำแบบนี้ หลักการคืออะไร', score: 5 },
+                    { label: 'ดูผลลัพธ์และความคุ้มค่า', score: 2 },
+                    { label: 'ทำตามขั้นตอนที่คุ้นเคย', score: 2 },
+                    { label: 'ดูว่ากระทบความรู้สึกใครในทีมไหม', score: 2 }
+                ]},
+                { func: 'Ti', scale: 'ฉันมักสังเกตเห็นจุดย้อนแย้งหรือช่องโหว่ในตรรกะของคนอื่นได้ง่าย', scenario: 'ฟังคนโต้แย้งกัน คุณมักจับจุดอะไรได้ก่อน?', options: [
+                    { label: 'จุดที่เหตุผลขัดแย้งกันเองหรือตรรกะไม่เชื่อมกัน', score: 5 },
+                    { label: 'เป้าหมายหรือผลประโยชน์ที่แต่ละฝ่ายต้องการ', score: 2 },
+                    { label: 'ข้อเท็จจริงหรือข้อมูลที่อ้างอิงผิดพลาด', score: 3 },
+                    { label: 'อารมณ์หรือความรู้สึกที่ซ่อนอยู่ของทั้งสองฝั่ง', score: 2 }
+                ]},
+                { func: 'Ti', scale: 'ฉันชอบแยกแยะปัญหาออกเป็นชิ้นส่วนเล็ก ๆ เพื่อดูว่ามันทำงานอย่างไร', scenario: 'เจอระบบหรือเรื่องที่ซับซ้อน คุณมักทำอย่างไร?', options: [
+                    { label: 'แยกส่วนประกอบและวิเคราะห์กลไกการทำงานทีละจุด', score: 5 },
+                    { label: 'วางแผนสั่งการและจัดลำดับความสำคัญของงาน', score: 2 },
+                    { label: 'ดูว่าอดีตเคยจัดการเรื่องนี้ด้วยวิธีใด', score: 2 },
+                    { label: 'มองหาภาพรวมและทางเลือกใหม่ ๆ', score: 3 }
+                ]},
+                { func: 'Ti', scale: 'ความถูกต้องแม่นยำตามหลักเหตุผลสำคัญกว่าการทำตามกระแสนิยม', scenario: 'ทุกคนรอบตัวเชื่อเรื่องหนึ่ง แต่คุณเห็นว่าตรรกะยังไม่ลงตัว คุณทำอย่างไร?', options: [
+                    { label: 'ยึดตามเหตุผลและการพิสูจน์ของตัวเองจนกว่าจะกระจ่าง', score: 5 },
+                    { label: 'ดูว่าเรื่องนั้นส่งผลต่อภาพรวมหรือเป้าหมายไหม', score: 2 },
+                    { label: 'ทำตามไปก่อนเพื่อไม่ให้เกิดปัญหา', score: 2 },
+                    { label: 'ดูความรู้สึกของคนในกลุ่มเพื่อรักษาบรรยากาศ', score: 2 }
+                ]},
+                { func: 'Ti', scale: 'ฉันชอบนิยามคำศัพท์หรือแนวคิดให้ชัดเจนและตรงประเด็น', scenario: 'เวลาคนใช้คำกว้าง ๆ เช่น “สำเร็จ” หรือ “ยุติธรรม” คุณมักคิดอย่างไร?', options: [
+                    { label: 'อยากแยกนิยามและเงื่อนไขให้ชัดเจนว่าหมายถึงอะไรกันแน่', score: 5 },
+                    { label: 'มองที่ตัวชี้วัดและผลลัพธ์ที่จับต้องได้', score: 2 },
+                    { label: 'ดูจากความหมายที่เข้าใจกันทั่วไป', score: 2 },
+                    { label: 'ดูจากความรู้สึกและคุณค่าทางใจของแต่ละคน', score: 2 }
+                ]},
+                { func: 'Ti', scale: 'ฉันมักใช้เวลาคิดทบทวนในหัวเพื่อสร้างความเข้าใจที่สมบูรณ์แบบของตัวเอง', scenario: 'เมื่อมีคำถามคาใจ คุณมักทำอย่างไร?', options: [
+                    { label: 'คิดทบทวนและต่อจิ๊กซอว์เหตุผลในหัวจนเข้าใจถ่องแท้', score: 5 },
+                    { label: 'ค้นหาคำตอบและวิธีปฏิบัติที่เร็วที่สุด', score: 2 },
+                    { label: 'เปิดดูข้อมูลหรือบันทึกที่เคยจดไว้', score: 2 },
+                    { label: 'ลองตั้งสมมติฐานใหม่ ๆ หลายมุม', score: 3 }
+                ]},
+                { func: 'Ti', scale: 'ฉันไม่ชอบทำตามกฎโดยไม่เข้าใจเหตุผลที่แท้จริงของกฎนั้น', scenario: 'เจอระเบียบที่ดูไม่มีเหตุผลรองรับ คุณมักรู้สึกอย่างไร?', options: [
+                    { label: 'สงสัยและอยากรู้เหตุผลแท้จริงเบื้องหลังกฎนั้น', score: 5 },
+                    { label: 'หงุดหงิดหากมันขัดขวางประสิทธิภาพการทำงาน', score: 2 },
+                    { label: 'ปฏิบัติตามเพราะถือเป็นกติกาที่มีอยู่', score: 2 },
+                    { label: 'ดูว่าคนอื่นเดือดร้อนจากกฎนี้ไหม', score: 2 }
+                ]},
+                { func: 'Ti', scale: 'ฉันชอบแก้โจทย์หรือปริศนาที่ต้องใช้การวิเคราะห์เชิงลึก', scenario: 'กิจกรรมแบบไหนที่ทำให้คุณรู้สึกเพลินและลืมเวลา?', options: [
+                    { label: 'การไขปริศนา วิเคราะห์ระบบ หรือหาคำตอบเชิงตรรกะ', score: 5 },
+                    { label: 'การวางแผนนำทีมและบริหารโปรเจกต์ให้สำเร็จ', score: 2 },
+                    { label: 'การจัดระเบียบและทำงานฝีมือที่ละเอียด', score: 2 },
+                    { label: 'การคิดไอเดียสร้างสรรค์และสำรวจสิ่งใหม่', score: 3 }
+                ]},
+                { func: 'Ti', scale: 'ฉันมักมองเรื่องต่าง ๆ อย่างเป็นกลางและแยกแยะอารมณ์ออกจากเหตุผล', scenario: 'เมื่อเพื่อนสนิทมาขอคำปรึกษาเรื่องปัญหา คุณมักช่วยอย่างไร?', options: [
+                    { label: 'ช่วยวิเคราะห์ต้นตอและโครงสร้างปัญหาอย่างเป็นเหตุเป็นผล', score: 5 },
+                    { label: 'ช่วยวางแผนขั้นตอนแก้ปัญหาและตัดสินใจ', score: 2 },
+                    { label: 'เล่าเคสคล้าย ๆ กันที่เคยผ่านมา', score: 2 },
+                    { label: 'รับฟังและปลอบโยนความรู้สึกของเขาก่อน', score: 2 }
+                ]},
+                { func: 'Ti', scale: 'ฉันชอบความเรียบง่ายและกระชับของหลักการที่ไม่ซับซ้อนเกินจำเป็น', scenario: 'ระหว่างวิธีที่ซับซ้อนแต่มีลูกเล่น กับหลักการที่เรียบง่ายแต่แม่นยำ คุณชอบแบบไหน?', options: [
+                    { label: 'หลักการที่เรียบง่าย กระชับ และสอดคล้องกันทุกจุด', score: 5 },
+                    { label: 'วิธีที่ให้ผลลัพธ์สูงสุดและคุ้มค่าที่สุด', score: 2 },
+                    { label: 'วิธีที่คุ้นเคยและทำตามได้ง่าย', score: 2 },
+                    { label: 'วิธีที่มีไอเดียแปลกใหม่น่าสนใจ', score: 3 }
+                ]},
+                { func: 'Ti', scale: 'ฉันมักตรวจสอบความสอดคล้องของข้อมูลก่อนสรุปสิ่งใด', scenario: 'อ่านข่าวหรือข้อมูลใหม่ คุณมักทำอย่างไร?', options: [
+                    { label: 'ตรวจสอบเหตุผลและความสอดคล้องของข้อมูลก่อนเชื่อ', score: 5 },
+                    { label: 'ดูว่าข้อมูลนี้ส่งผลต่อแผนหรือการตัดสินใจอย่างไร', score: 2 },
+                    { label: 'เทียบกับสิ่งที่เคยรู้และเคยเจอมาก่อน', score: 2 },
+                    { label: 'คิดต่อยอดว่านำไปเชื่อมกับเรื่องอื่นได้ไหม', score: 3 }
+                ]},
+                { func: 'Ti', scale: 'ฉันชอบพึ่งพาความเข้าใจของตัวเองมากกว่าการพึ่งพาคำบอกเล่าลอย ๆ', scenario: 'เมื่อต้องเรียนรู้ทักษะใหม่ คุณมักทำอย่างไร?', options: [
+                    { label: 'ทำความเข้าใจแก่นของทักษะนั้นด้วยตัวเองจนทะลุ', score: 5 },
+                    { label: 'ดูตัวอย่างความสำเร็จและเร่งทำให้ได้ผลลัพธ์', score: 2 },
+                    { label: 'ฝึกตามแบบแผนทีละขั้นอย่างสม่ำเสมอ', score: 2 },
+                    { label: 'ทดลองพลิกแพลงตามจังหวะและความสนุก', score: 3 }
+                ]},
+                { func: 'Ti', scale: 'ฉันมักตั้งคำถามย่อยเพื่อทดสอบว่าแนวคิดนั้นแข็งแรงจริงไหม', scenario: 'ฟังไอเดียที่น่าสนใจ คุณมักคิดอะไรต่อ?', options: [
+                    { label: 'ตั้งคำถามท้าทายเพื่อดูว่าไอเดียนี้มีจุดอ่อนตรงไหน', score: 5 },
+                    { label: 'คิดต่อว่าจะนำไปทำให้เกิดผลลัพธ์ได้อย่างไร', score: 2 },
+                    { label: 'เทียบกับวิธีเดิมว่าต่างกันอย่างไร', score: 2 },
+                    { label: 'คิดต่อยอดไอเดียให้แตกแขนงออกไปอีก', score: 3 }
+                ]},
+
+                { func: 'Te', scale: 'ฉันให้ความสำคัญกับประสิทธิภาพ ผลลัพธ์ที่เป็นรูปธรรม และเป้าหมายที่ชัด', scenario: 'เมื่อเริ่มทำงานกลุ่ม คุณอยากเห็นสิ่งใดก่อน?', options: [
+                    { label: 'เป้าหมายชัดเจน แบ่งหน้าที่ชัด และกำหนดเวลาเสร็จ', score: 5 },
+                    { label: 'ไอเดียใหม่ ๆ ที่น่าตื่นเต้น', score: 2 },
+                    { label: 'บรรยากาศที่เป็นกันเอง', score: 2 },
+                    { label: 'การวิเคราะห์หลักการให้ถ่องแท้', score: 2 }
+                ]},
+                { func: 'Te', scale: 'ฉันชอบจัดระบบงาน เวลา และทรัพยากรให้เดินหน้าได้อย่างลื่นไหลและคุ้มค่า', scenario: 'เห็นงานหลายอย่างกองรวมกัน คุณมักทำอย่างไร?', options: [
+                    { label: 'จัดลำดับความสำคัญ แยกงานเร่งด่วน และทำตามแผน', score: 5 },
+                    { label: 'คิดไอเดียใหม่ ๆ ว่าทำแบบไหนน่าสนใจกว่า', score: 2 },
+                    { label: 'ทำตามลำดับเดิมที่คุ้นเคย', score: 2 },
+                    { label: 'ถามความเห็นและกระจายงานให้คนในทีมช่วยดู', score: 2 }
+                ]},
+                { func: 'Te', scale: 'เมื่อต้องตัดสินใจ ฉันมักมองที่ข้อเท็จจริง ข้อมูล และผลลัพธ์ที่จะเกิดขึ้น', scenario: 'เปรียบเทียบสองทางเลือก คุณมักชั่งน้ำหนักจากสิ่งใด?', options: [
+                    { label: 'ผลลัพธ์ที่เป็นรูปธรรม ความคุ้มค่า และความเป็นไปได้จริง', score: 5 },
+                    { label: 'ความรู้สึกและคุณค่าที่ตรงกับใจตัวเอง', score: 2 },
+                    { label: 'ประสบการณ์เดิมที่เคยใช้ได้ผล', score: 2 },
+                    { label: 'ความกลมเกลียวและความรู้สึกของคนรอบข้าง', score: 2 }
+                ]},
+                { func: 'Te', scale: 'ฉันมักเข้ามารับหน้าที่ประสานงานหรือขับเคลื่อนให้กลุ่มเดินไปข้างหน้า', scenario: 'ทีมทำงานช้าหรือหลุดเป้า คุณมักทำอย่างไร?', options: [
+                    { label: 'เข้ามาจัดระบบ เร่งจังหวะ และทวงถามความคืบหน้าให้ชัด', score: 5 },
+                    { label: 'เสนอไอเดียใหม่ที่อาจช่วยให้ทำงานง่ายขึ้น', score: 2 },
+                    { label: 'ทำส่วนของตัวเองให้เสร็จตามมาตรฐานเป๊ะ', score: 2 },
+                    { label: 'ช่วยประคองบรรยากาศไม่ให้คนในทีมเครียดเกินไป', score: 2 }
+                ]},
+                { func: 'Te', scale: 'ฉันชอบเห็นความก้าวหน้าและตัวชี้วัดที่ชัดเจนว่างานเดินไปถึงไหนแล้ว', scenario: 'ทำงานระยะยาว คุณชอบสิ่งใดมากกว่า?', options: [
+                    { label: 'มี Milestone เป้าหมายย่อย และวัดผลความคืบหน้าได้ชัด', score: 5 },
+                    { label: 'มีอิสระคิดและปรับเปลี่ยนได้ตลอดเวลา', score: 2 },
+                    { label: 'มีขั้นตอนมาตรฐานที่ทำซ้ำได้มั่นคง', score: 2 },
+                    { label: 'ได้ทำงานร่วมกับคนที่เข้าขากันดี', score: 2 }
+                ]},
+                { func: 'Te', scale: 'ฉันมักพูดจาตรงไปตรงมาและเน้นสาระสำคัญเพื่อไม่ให้เสียเวลา', scenario: 'เวลาอธิบายงานหรือเสนอเรื่อง คุณชอบแบบไหน?', options: [
+                    { label: 'เข้าประเด็น ตรงไปตรงมา ชัดเจน และสั้นกระชับ', score: 5 },
+                    { label: 'เล่าเรื่องราวและสร้างแรงบันดาลใจไปพร้อมกัน', score: 2 },
+                    { label: 'ลงรายละเอียดและลำดับเหตุการณ์ให้ครบถ้วน', score: 2 },
+                    { label: 'ปรับน้ำเสียงให้ละมุนและเข้ากับผู้ฟัง', score: 2 }
+                ]},
+                { func: 'Te', scale: 'ฉันรู้สึกหงุดหงิดเมื่อเห็นเวลาหรือทรัพยากรถูกใช้ไปอย่างสูญเปล่า', scenario: 'ประชุมยืดเยื้อ 2 ชั่วโมงแต่ยังไม่ได้ข้อสรุป คุณรู้สึกอย่างไร?', options: [
+                    { label: 'อยากตัดเข้าประเด็นและสรุป Action Plan ให้จบ', score: 5 },
+                    { label: 'ยังสนุกถ้ามีการแลกเปลี่ยนไอเดียใหม่ ๆ', score: 2 },
+                    { label: 'จดรายละเอียดไปเรื่อย ๆ ตามระเบียบ', score: 2 },
+                    { label: 'กังวลว่าคนอื่นจะเบื่อหรืออึดอัดบรรยากาศ', score: 2 }
+                ]},
+                { func: 'Te', scale: 'ฉันชอบวางโครงสร้างและกติกาให้ชัดเจนตั้งแต่เริ่มต้น', scenario: 'เริ่มโปรเจกต์ร่วมกับคนอื่น คุณมักเริ่มจากสิ่งใด?', options: [
+                    { label: 'ตกลงขอบเขตงาน เป้าหมาย และความรับผิดชอบให้ชัดเจน', score: 5 },
+                    { label: 'ระดมไอเดียกว้าง ๆ ว่าอยากทำอะไรให้ปัง', score: 2 },
+                    { label: 'ดูว่าเคยมีตัวอย่างหรือรูปแบบไหนมาก่อน', score: 2 },
+                    { label: 'ทำความรู้จักและสร้างความคุ้นเคยกับทีมก่อน', score: 2 }
+                ]},
+                { func: 'Te', scale: 'ฉันมักมองหาวิธีที่ทำให้ทำงานได้เร็วขึ้นและมีประสิทธิภาพมากขึ้นเสมอ', scenario: 'เจอขั้นตอนทำงานที่ช้า คุณมักทำอย่างไร?', options: [
+                    { label: 'ออกแบบขั้นตอนใหม่หรือใช้เครื่องมือช่วยให้งานไวขึ้น', score: 5 },
+                    { label: 'คิดไอเดียพลิกแพลงแก้ปัญหาเฉพาะหน้า', score: 2 },
+                    { label: 'อดทนทำตามขั้นตอนเดิมให้ครบ', score: 2 },
+                    { label: 'คุยกับทีมว่าติดขัดหรือเหนื่อยตรงไหน', score: 2 }
+                ]},
+                { func: 'Te', scale: 'ฉันกล้าตัดสินใจเด็ดขาดเมื่อถึงเวลาต้องเลือก', scenario: 'เมื่อสถานการณ์บีบให้ต้องฟันธง คุณมักทำอย่างไร?', options: [
+                    { label: 'ประเมินข้อมูลและตัดสินใจเลือกทางที่ได้ผลทันที', score: 5 },
+                    { label: 'ลังเลเพราะอยากเก็บทางเลือกอื่นไว้ก่อน', score: 2 },
+                    { label: 'ยึดตามแนวทางที่เคยทำมา', score: 2 },
+                    { label: 'สอบถามความเห็นของคนรอบข้างก่อน', score: 2 }
+                ]},
+                { func: 'Te', scale: 'ฉันชอบจัดการสิ่งรอบตัวให้เป็นระเบียบเรียบร้อยเพื่อพร้อมใช้งาน', scenario: 'โต๊ะทำงานหรือพื้นที่ทำงานของคุณมักเป็นอย่างไร?', options: [
+                    { label: 'จัดเป็นหมวดหมู่ชัดเจน หยิบใช้งานได้รวดเร็ว', score: 5 },
+                    { label: 'มีกองไอเดีย กระดาษ หรือของน่าสนใจวางอยู่', score: 2 },
+                    { label: 'เป็นระเบียบตามแบบแผนที่เคยชิน', score: 2 },
+                    { label: 'เน้นบรรยากาศสบาย ๆ น่ามอง', score: 2 }
+                ]},
+                { func: 'Te', scale: 'ฉันให้คุณค่ากับความรับผิดชอบและการทำให้งานสำเร็จตามที่ตกลง', scenario: 'เมื่อรับปากว่าจะทำสิ่งใด คุณมักยึดสิ่งใด?', options: [
+                    { label: 'ทำให้สำเร็จตามเป้าและคุณภาพที่ตกลงไว้ให้ได้', score: 5 },
+                    { label: 'ทำให้สนุกและใส่ไอเดียสร้างสรรค์ลงไปด้วย', score: 2 },
+                    { label: 'ทำตามขั้นตอนและกำหนดการที่วางไว้อย่างเคร่งครัด', score: 2 },
+                    { label: 'ดูแลให้ทุกฝ่ายพึงพอใจและสบายใจ', score: 2 }
+                ]},
+                { func: 'Te', scale: 'ฉันมักมองปัญหาในมุมของการบริหารจัดการและแก้ไขให้จบ', scenario: 'เกิดปัญหาขึ้นในทีม คุณมักถามคำถามใดก่อน?', options: [
+                    { label: '“ใครต้องรับผิดชอบอะไร และต้องแก้ยังไงให้จบไวที่สุด?”', score: 5 },
+                    { label: '“มีไอเดียหรือมุมมองใหม่ ๆ อะไรที่ช่วยพลิกเกมได้ไหม?”', score: 2 },
+                    { label: '“ปกติเวลาเกิดแบบนี้เคยแก้กันยังไง?”', score: 2 },
+                    { label: '“ตอนนี้บรรยากาศในทีมเป็นยังไง ใครเครียดไหม?”', score: 2 }
+                ]},
+
+                { func: 'Fi', scale: 'ฉันมีค่านิยมและความรู้สึกภายในที่ชัดเจน และยึดมั่นในสิ่งนั้น', scenario: 'เลือกระหว่างได้เปรียบแต่ขัดใจ กับตรงใจแต่เสียเปรียบ?', options: [
+                    { label: 'เลือกสิ่งที่ตรงกับค่านิยมและความรู้สึกจริงในใจ', score: 5 },
+                    { label: 'เลือกสิ่งที่ได้ผลลัพธ์และคุ้มค่าที่สุด', score: 2 },
+                    { label: 'เลือกสิ่งที่รักษาความสัมพันธ์ไว้ได้', score: 2 },
+                    { label: 'วิเคราะห์เหตุผลของทั้งสองฝั่ง', score: 2 }
+                ]},
+                { func: 'Fi', scale: 'ฉันให้ความสำคัญกับ “ความเป็นตัวของตัวเอง” และความจริงใจมาก', scenario: 'เวลาต้องเข้าสังคมหรือทำงาน คุณรู้สึกอย่างไรกับการต้องเสแสร้ง?', options: [
+                    { label: 'อึดอัดมาก อยากเป็นตัวเองและซื่อสัตย์กับใจมากกว่า', score: 5 },
+                    { label: 'ทำได้ถ้าช่วยให้เป้าหมายหรือความสัมพันธ์เดินหน้า', score: 2 },
+                    { label: 'ทำตามมารยาทและบทบาทที่เหมาะสมกับสถานการณ์', score: 2 },
+                    { label: 'ปรับตัวตามบรรยากาศเพื่อให้ทุกคนสบายใจ', score: 2 }
+                ]},
+                { func: 'Fi', scale: 'อารมณ์และความรู้สึกภายในของฉันมักลึกซึ้ง แม้ภายนอกอาจดูสงบนิ่ง', scenario: 'เวลาเสียใจหรือประทับใจมาก ๆ คุณมักแสดงออกอย่างไร?', options: [
+                    { label: 'เก็บความรู้สึกไว้ข้างในลึก ๆ และรับรู้ได้ชัดเจนด้วยตัวเอง', score: 5 },
+                    { label: 'คิดวิเคราะห์เหตุผลของเรื่องนั้นเพื่อทำความเข้าใจ', score: 2 },
+                    { label: 'แสดงออกเรียบ ๆ ตามปกติของตัวเอง', score: 2 },
+                    { label: 'แบ่งปันหรือพูดคุยกับคนรอบข้างทันที', score: 2 }
+                ]},
+                { func: 'Fi', scale: 'ฉันมักตัดสินใจจาก “ความรู้สึกว่าสิ่งนี้ถูกหรือควรสำหรับใจฉันไหม”', scenario: 'มีคนชวนทำสิ่งที่ดูคุ้มค่าแต่คุณรู้สึกตะขิดตะขวงใจ คุณทำอย่างไร?', options: [
+                    { label: 'ปฏิเสธหรือชะลอไว้ เพราะความรู้สึกขัดใจสำคัญมาก', score: 5 },
+                    { label: 'คำนวณความคุ้มค่าและผลลัพธ์เป็นหลัก', score: 2 },
+                    { label: 'ดูว่าเคยทำแล้วมีปัญหาอะไรไหม', score: 2 },
+                    { label: 'ดูว่าคนอื่นทำกันอย่างไร', score: 2 }
+                ]},
+                { func: 'Fi', scale: 'ฉันเคารพความแตกต่างและพื้นที่ทางใจของแต่ละคนอย่างมาก', scenario: 'เห็นคนอื่นมีไลฟ์สไตล์หรือความเชื่อต่างจากตัวเอง คุณรู้สึกอย่างไร?', options: [
+                    { label: 'เคารพในตัวตนของเขา ทุกคนมีสิทธิ์เลือกทางของตัวเอง', score: 5 },
+                    { label: 'สงสัยว่าเหตุผลหรือตรรกะของเขาคืออะไร', score: 2 },
+                    { label: 'เทียบกับวิถีที่ตัวเองคุ้นเคย', score: 2 },
+                    { label: 'อยากชวนคุยเพื่อเชื่อมความเข้าใจร่วมกัน', score: 2 }
+                ]},
+                { func: 'Fi', scale: 'ฉันมักเชื่อมโยงเรื่องราวเข้ากับประสบการณ์และอารมณ์ส่วนตัว', scenario: 'ฟังเพลงหรือดูฉากประทับใจ คุณมักนึกถึงอะไร?', options: [
+                    { label: 'ความทรงจำ ความรู้สึก หรือเรื่องราวส่วนตัวที่ตรงกับใจ', score: 5 },
+                    { label: 'เทคนิคการเล่าเรื่องหรือแนวคิดเบื้องหลัง', score: 2 },
+                    { label: 'ฉากหรือเหตุการณ์คล้าย ๆ กันที่เคยดูมาก่อน', score: 2 },
+                    { label: 'นึกถึงเพื่อนหรือคนที่อยากแชร์ความรู้สึกนี้ด้วย', score: 2 }
+                ]},
+                { func: 'Fi', scale: 'ฉันรู้สึกเหนื่อยหากต้องทำสิ่งที่ขัดแย้งกับจริยธรรมหรือค่านิยมของตัวเอง', scenario: 'ถูกขอให้ทำสิ่งที่ดูขัดกับหลักการในใจ คุณมักทำอย่างไร?', options: [
+                    { label: 'ยืนหยัดในจุดยืนของตัวเอง แม้จะต้องแลกด้วยความลำบาก', score: 5 },
+                    { label: 'หาทางออกเชิงระบบที่ลดผลกระทบให้ได้มากที่สุด', score: 2 },
+                    { label: 'ดูระเบียบและข้อกำหนดที่เป็นทางการ', score: 2 },
+                    { label: 'พยายามประนีประนอมเพื่อไม่ให้แตกหัก', score: 2 }
+                ]},
+                { func: 'Fi', scale: 'ฉันชอบใช้เวลาอยู่กับตัวเองเพื่อสำรวจว่าตอนนี้ใจฉันต้องการอะไร', scenario: 'เมื่อรู้สึกสับสนในชีวิต คุณมักทำอย่างไร?', options: [
+                    { label: 'อยู่เงียบ ๆ ฟังเสียงหัวใจและทบทวนคุณค่าที่แท้จริงของตัวเอง', score: 5 },
+                    { label: 'เขียนลิสต์เหตุผลและวิเคราะห์ข้อดีข้อเสีย', score: 2 },
+                    { label: 'ทำกิจวัตรเดิม ๆ ให้จิตใจนิ่งลง', score: 2 },
+                    { label: 'ออกไปเจอผู้คนเพื่อเปลี่ยนบรรยากาศ', score: 2 }
+                ]},
+                { func: 'Fi', scale: 'ฉันมักรับรู้ความรู้สึกของผู้อื่นผ่านการเอาใจเขามาใส่ใจเราอย่างลึกซึ้ง', scenario: 'เห็นคนอื่นกำลังเศร้า คุณมักรู้สึกอย่างไร?', options: [
+                    { label: 'เข้าใจความรู้สึกนั้นได้ลึกซึ้งเหมือนสัมผัสได้ด้วยใจ', score: 5 },
+                    { label: 'คิดหาวิธีแก้ปัญหาให้เขาหลุดพ้นจากเรื่องนั้น', score: 2 },
+                    { label: 'นึกถึงตอนที่ตัวเองเคยรู้สึกแบบนั้น', score: 2 },
+                    { label: 'เข้าไปปลอบและดูแลบรรยากาศรอบตัวเขา', score: 2 }
+                ]},
+                { func: 'Fi', scale: 'ความจริงใจเป็นสิ่งที่ฉันให้ค่าสูงสุดในความสัมพันธ์', scenario: 'ในมิตรภาพหรือความรัก คุณให้ความสำคัญกับสิ่งใดที่สุด?', options: [
+                    { label: 'ความจริงใจ ความเข้าใจตัวตน และความผูกพันที่แท้จริง', score: 5 },
+                    { label: 'การสนับสนุนกันให้เติบโตและประสบความสำเร็จ', score: 2 },
+                    { label: 'ความสม่ำเสมอ ความไว้ใจได้ และความมั่นคง', score: 2 },
+                    { label: 'การได้ใช้เวลาร่วมกันอย่างสนุกสนานและอบอุ่น', score: 2 }
+                ]},
+                { func: 'Fi', scale: 'ฉันมักไม่ชอบถูกบังคับหรือถูกชี้นำให้คิดเหมือนคนอื่น', scenario: 'มีคนพยายามยัดเยียดมุมมองให้คุณ คุณมักรู้สึกอย่างไร?', options: [
+                    { label: 'อยากถอยห่างและรักษาพื้นที่ความคิดของตัวเองไว้', score: 5 },
+                    { label: 'โต้แย้งหรือถามหาเหตุผลที่สมเหตุสมผล', score: 2 },
+                    { label: 'รับฟังไว้เงียบ ๆ แต่ยังยึดแนวทางเดิม', score: 2 },
+                    { label: 'พยายามหาจุดร่วมเพื่อไม่ให้บรรยากาศเสีย', score: 2 }
+                ]},
+                { func: 'Fi', scale: 'ฉันชอบงานหรือกิจกรรมที่เปิดพื้นที่ให้แสดงตัวตนและรสนิยมของตัวเอง', scenario: 'เลือกระหว่างงานที่ได้เงินดีแต่ไร้ตัวตน กับงานที่ตรงใจและมีคุณค่า คุณเอนเอียงไปทางไหน?', options: [
+                    { label: 'งานที่ตรงกับตัวตนและให้ความหมายกับใจมากกว่า', score: 5 },
+                    { label: 'งานที่ให้ผลตอบแทนและโอกาสเติบโตชัดเจน', score: 2 },
+                    { label: 'งานที่มั่นคงและมีขอบเขตชัดเจน', score: 2 },
+                    { label: 'งานที่ได้พบปะผู้คนและสนุกไปกับบรรยากาศ', score: 2 }
+                ]},
+                { func: 'Fi', scale: 'ฉันมักจำความรู้สึกที่เกิดขึ้นกับตัวเองในเหตุการณ์ต่าง ๆ ได้ชัดเจน', scenario: 'เมื่อนึกถึงเหตุการณ์ในอดีต คุณมักจำอะไรได้ชัด?', options: [
+                    { label: 'ความรู้สึกและอารมณ์ที่เกิดขึ้นในใจตอนนั้น', score: 5 },
+                    { label: 'เหตุผลและบทสรุปของเรื่องนั้น', score: 2 },
+                    { label: 'รายละเอียดเหตุการณ์และลำดับเวลา', score: 2 },
+                    { label: 'คำพูดหรือบทสนทนาที่เกิดขึ้น', score: 2 }
+                ]},
+
+                { func: 'Fe', scale: 'ฉันไวต่อบรรยากาศและอารมณ์ของคนรอบข้างได้ง่ายมาก', scenario: 'เดินเข้ากลุ่มที่เพิ่งขัดแย้งกัน คุณรับรู้สิ่งใดก่อน?', options: [
+                    { label: 'รับรู้ได้ทันทีว่าบรรยากาศตึงเครียดหรือใครไม่สบายใจ', score: 5 },
+                    { label: 'สังเกตเหตุการณ์และรายละเอียดตรงหน้า', score: 2 },
+                    { label: 'วิเคราะห์สาเหตุอย่างเป็นเหตุเป็นผล', score: 2 },
+                    { label: 'คาดการณ์ผลกระทบต่ออนาคต', score: 2 }
+                ]},
+                { func: 'Fe', scale: 'ฉันชอบดูแลเอาใจใส่และทำให้คนรอบตัวรู้สึกสบายใจหรือเป็นส่วนหนึ่งของกลุ่ม', scenario: 'ในกลุ่มมีคนใหม่หรือคนที่ดูเงียบเหงา คุณมักทำอย่างไร?', options: [
+                    { label: 'ชวนคุยหรือดูแลให้เขารู้สึกอบอุ่นและมีส่วนร่วม', score: 5 },
+                    { label: 'ปล่อยให้เขาเป็นอิสระตามสบายก่อน', score: 2 },
+                    { label: 'ทักทายตามมารยาทและรอดูจังหวะ', score: 2 },
+                    { label: 'คิดไอเดียกิจกรรมสนุก ๆ มาดึงดูด', score: 3 }
+                ]},
+                { func: 'Fe', scale: 'การรักษาความกลมเกลียวและความสัมพันธ์ที่ดีในกลุ่มเป็นเรื่องสำคัญสำหรับฉัน', scenario: 'เห็นเพื่อนสองคนเริ่มขัดแย้งกัน คุณมักอยากทำอะไร?', options: [
+                    { label: 'ช่วยไกล่เกลี่ยและประสานให้บรรยากาศกลับมาดีกัน', score: 5 },
+                    { label: 'ชี้ให้เห็นเหตุผลและข้อเท็จจริงของทั้งสองฝ่าย', score: 2 },
+                    { label: 'เว้นระยะไว้ก่อนเพื่อไม่ให้เข้าไปพัวพัน', score: 2 },
+                    { label: 'หาเรื่องอื่นมาเบี่ยงเบนความสนใจ', score: 3 }
+                ]},
+                { func: 'Fe', scale: 'ฉันมักปรับวิธีพูดและน้ำเสียงให้เหมาะกับผู้ฟังแต่ละคนโดยอัตโนมัติ', scenario: 'คุยเรื่องเดียวกันกับผู้ใหญ่ กับเพื่อนสนิท คุณมักทำอย่างไร?', options: [
+                    { label: 'ปรับน้ำเสียงและคำพูดให้เข้ากับผู้ฟังและบรรยากาศทันที', score: 5 },
+                    { label: 'พูดตรงตามหลักการและเหตุผลเหมือนเดิม', score: 2 },
+                    { label: 'เล่าตามลำดับข้อเท็จจริงที่เกิดขึ้น', score: 2 },
+                    { label: 'ใส่ไอเดียหรือมุกตลกตามจังหวะที่นึกออก', score: 3 }
+                ]},
+                { func: 'Fe', scale: 'ฉันรู้สึกอึดอัดเมื่อบรรยากาศรอบตัวตึงเครียดหรือเต็มไปด้วยความไม่พอใจ', scenario: 'อยู่ในห้องที่ทุกคนเงียบและบรรยากาศมาคุ คุณรู้สึกอย่างไร?', options: [
+                    { label: 'รับรู้แรงกดดันทางอารมณ์ได้ไวและอยากคลี่คลายบรรยากาศ', score: 5 },
+                    { label: 'เฉย ๆ และโฟกัสกับงานหรือความคิดตัวเอง', score: 2 },
+                    { label: 'สังเกตว่าเกิดอะไรขึ้นตามความเป็นจริง', score: 2 },
+                    { label: 'อยากชวนเปลี่ยนไปทำอย่างอื่นที่สนุกกว่า', score: 3 }
+                ]},
+                { func: 'Fe', scale: 'ฉันชอบให้กำลังใจ ชื่นชม และส่งต่อพลังบวกให้คนรอบข้าง', scenario: 'เพื่อนทำสำเร็จหรือกำลังท้อแท้ คุณมักทำอย่างไร?', options: [
+                    { label: 'ให้กำลังใจ ชื่นชม และคอยซัพพอร์ตความรู้สึกอย่างอบอุ่น', score: 5 },
+                    { label: 'วิเคราะห์จุดแข็งและแนะแนวทางพัฒนาต่อ', score: 2 },
+                    { label: 'อยู่เคียงข้างแบบเงียบ ๆ ไม่ก้าวก่าย', score: 2 },
+                    { label: 'ชวนฉลองหรือหาเรื่องสนุกทำร่วมกัน', score: 3 }
+                ]},
+                { func: 'Fe', scale: 'ฉันมักคำนึงถึงผลกระทบต่อคนอื่นก่อนที่จะพูดหรือตัดสินใจทำอะไร', scenario: 'ก่อนจะพูดความจริงที่อาจกระทบใจคนฟัง คุณมักคิดอย่างไร?', options: [
+                    { label: 'คิดถึงความรู้สึกของคนฟังและหาวิธีสื่อสารให้นุ่มนวล', score: 5 },
+                    { label: 'พูดตรง ๆ ตามความจริงเพื่อความชัดเจน', score: 2 },
+                    { label: 'ดูข้อมูลและข้อเท็จจริงว่าถูกต้องไหม', score: 2 },
+                    { label: 'คิดหาคำพูดที่พลิกมุมให้ดูน่าสนใจ', score: 3 }
+                ]},
+                { func: 'Fe', scale: 'ฉันมีความสุขเวลาที่ได้ช่วยเหลือหรือแบ่งปันสิ่งดี ๆ ให้ผู้อื่น', scenario: 'ทำอาหารอร่อยหรือเจอของดี คุณมักนึกถึงใคร?', options: [
+                    { label: 'นึกถึงคนรอบข้างและอยากแบ่งปันให้พวกเขาได้สัมผัสด้วย', score: 5 },
+                    { label: 'เก็บไว้ใช้หรือจัดการตามแผนของตัวเอง', score: 2 },
+                    { label: 'จดจำไว้เป็นข้อมูลสำหรับครั้งหน้า', score: 2 },
+                    { label: 'คิดว่าเอาไปต่อยอดทำอะไรสนุก ๆ ได้อีก', score: 3 }
+                ]},
+                { func: 'Fe', scale: 'ฉันมักจับอารมณ์ที่เปลี่ยนไปของคนใกล้ตัวได้แม้เขาจะไม่ได้พูดออกมา', scenario: 'เพื่อนตอบแชตสั้นผิดปกติ คุณมักสังเกตสิ่งใด?', options: [
+                    { label: 'รู้สึกได้ว่าเขาอาจกำลังนอยด์ ไม่สบายใจ หรือมีเรื่องในใจ', score: 5 },
+                    { label: 'คิดว่าเขาอาจกำลังยุ่งหรือติดธุระอยู่', score: 2 },
+                    { label: 'เทียบกับนิสัยการตอบแชตปกติของเขา', score: 2 },
+                    { label: 'นึกถึงเหตุการณ์แปลก ๆ ที่อาจเกิดขึ้นได้', score: 3 }
+                ]},
+                { func: 'Fe', scale: 'ฉันชอบสร้างความสามัคคีและทำให้ทุกคนในทีมรู้สึกมีส่วนร่วม', scenario: 'ในกิจกรรมกลุ่ม คุณมักอยากเห็นภาพแบบไหน?', options: [
+                    { label: 'ทุกคนร่วมมือกันด้วยดีและรู้สึกเป็นทีมเดียวกัน', score: 5 },
+                    { label: 'ทุกคนทำงานตามหน้าที่และบรรลุเป้าชัดเจน', score: 2 },
+                    { label: 'ทุกอย่างเป็นไปตามขั้นตอนที่วางไว้', score: 2 },
+                    { label: 'ทุกคนได้ลองไอเดียใหม่ ๆ ที่สนุกและท้าทาย', score: 3 }
+                ]},
+                { func: 'Fe', scale: 'ฉันมักรับรู้ความคาดหวังหรือความต้องการทางใจของคนรอบข้างได้ไว', scenario: 'อยู่ในงานเลี้ยงหรือสังสรรค์ คุณมักทำหน้าที่ใดตามธรรมชาติ?', options: [
+                    { label: 'คอยดูแลต้อนรับ เช็กบรรยากาศ และทำให้คนรอบตัวสบายใจ', score: 5 },
+                    { label: 'คุยเฉพาะเรื่องที่สนใจหรือถอยมานั่งมุมสงบ', score: 2 },
+                    { label: 'ทำตามธรรมเนียมหรือหน้าที่ที่ได้รับมอบหมาย', score: 2 },
+                    { label: 'พูดคุยเล่นสนุกและสร้างสีสันให้วงสนทนา', score: 3 }
+                ]},
+                { func: 'Fe', scale: 'คำชมหรือการตอบรับเชิงบวกจากคนรอบข้างมีผลต่อกำลังใจของฉันมาก', scenario: 'เมื่อทำงานเสร็จและได้รับการขอบคุณหรือชื่นชม คุณรู้สึกอย่างไร?', options: [
+                    { label: 'ปลื้มใจและมีพลังใจมากที่สิ่งที่ทำช่วยให้คนอื่นแฮปปี้', score: 5 },
+                    { label: 'พอใจที่งานสำเร็จตามเป้าหมายและตรรกะ', score: 2 },
+                    { label: 'รู้สึกโล่งใจที่ทำได้ตามมาตรฐาน', score: 2 },
+                    { label: 'ตื่นเต้นอยากทำโปรเจกต์ถัดไปต่อทันที', score: 3 }
+                ]},
+                { func: 'Fe', scale: 'ฉันมักให้ความสำคัญกับความรู้สึกส่วนรวมควบคู่ไปกับเรื่องของตัวเอง', scenario: 'เมื่อต้องตัดสินใจเรื่องที่มีผลกับคนหลายคน คุณมักคำนึงถึงสิ่งใด?', options: [
+                    { label: 'ผลกระทบต่อความรู้สึกและความสัมพันธ์ของทุกคนที่เกี่ยวข้อง', score: 5 },
+                    { label: 'ความสมเหตุสมผลและผลลัพธ์โดยรวมของระบบ', score: 2 },
+                    { label: 'กฎเกณฑ์และแนวปฏิบัติเดิมที่เคยใช้', score: 2 },
+                    { label: 'ความเป็นไปได้ใหม่ ๆ ที่จะเกิดขึ้นตามมา', score: 3 }
+                ]}
+            ];
+
+            let currentAnswerMode = 'scale';
+            let activeMbtiQuestions = [];
+            let selectedExplorerType = 'INTJ';
+            let pendingTheme = 'pink';
+
+            function applyTheme(themeKey) {
+                const validTheme = THEME_LABELS[themeKey] ? themeKey : 'pink';
+                pendingTheme = validTheme;
+                document.body.setAttribute('data-theme', validTheme);
+                document.querySelectorAll('.theme-choice-btn').forEach((btn) => {
+                    btn.classList.toggle('selected', btn.getAttribute('data-theme-choice') === validTheme);
+                });
+                const shortName = validTheme === 'bw' ? 'Black & White' : validTheme.charAt(0).toUpperCase() + validTheme.slice(1);
+                const navBtn = document.getElementById('nav-theme-btn');
+                if (navBtn) navBtn.textContent = `เปลี่ยนสีเว็บ: ${shortName}`;
+                try { localStorage.setItem('pinktype_theme', validTheme); } catch (err) {}
+            }
+
+            function previewTheme(themeKey) {
+                applyTheme(themeKey);
+            }
+
+            function confirmThemeAndEnter() {
+                applyTheme(pendingTheme);
+                document.getElementById('theme-welcome-modal').classList.add('hidden');
+            }
+
+            function openThemeModal() {
+                document.getElementById('theme-welcome-modal').classList.remove('hidden');
+            }
+
+            function shuffleArray(arr) {
+                const copy = arr.slice();
+                for (let i = copy.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    const temp = copy[i];
+                    copy[i] = copy[j];
+                    copy[j] = temp;
+                }
+                return copy;
+            }
+
+            // Build non-repeating questions up to 100 from the 104-question bank
+            function buildUniqueRandomQuestions(targetCount) {
+                const byFunc = {};
+                ALL_FUNCTIONS.forEach((fn) => {
+                    byFunc[fn] = shuffleArray(QUESTION_BANK.filter((q) => q.func === fn));
+                });
+
+                const picked = [];
+                let round = 0;
+                while (picked.length < targetCount) {
+                    const funcOrder = shuffleArray(ALL_FUNCTIONS);
+                    let addedInRound = 0;
+                    for (let i = 0; i < funcOrder.length && picked.length < targetCount; i++) {
+                        const fn = funcOrder[i];
+                        if (round < byFunc[fn].length) {
+                            picked.push(byFunc[fn][round]);
+                            addedInRound++;
+                        }
+                    }
+                    if (addedInRound === 0) break;
+                    round++;
+                }
+
+                return shuffleArray(picked);
+            }
+
+            function switchTab(tabName) {
+                ['explore', 'theory', 'test'].forEach((t) => {
+                    document.getElementById(`sec-${t}`).classList.toggle('hidden', t !== tabName);
+                    document.getElementById(`nav-${t}`).classList.toggle('active', t === tabName);
+                });
+            }
+
+            function jumpToTheoryElement(elementId) {
+                switchTab('theory');
+                setTimeout(() => {
+                    const el = document.getElementById(elementId);
+                    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }, 40);
+            }
+
+            function selectExplorerType(typeCode, shouldScroll) {
+                if (!mbtiProfiles[typeCode]) return;
+                selectedExplorerType = typeCode;
+                switchTab('explore');
+                renderExplorer();
+                try { history.replaceState(null, '', '#type=' + typeCode); } catch (err) {}
+                if (shouldScroll) {
+                    document.getElementById('explorer-detail').scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+
+            function computeCompatibility(typeA, typeB) {
+                const isGolden = (GOLDEN_PAIRS[typeA] || []).includes(typeB);
+                if (isGolden) {
+                    return {
+                        score: 95,
+                        levelLabel: 'Golden Pair',
+                        pillClass: 'pill-high',
+                        isGolden: true,
+                        detailText: 'Golden Pair • ฟังก์ชันหลักและรองเติมเต็มกันอย่างสมดุลที่สุด เข้าใจธรรมชาติของกันและกันได้ลึกซึ้ง'
+                    };
+                }
+                const stackA = mbtiProfiles[typeA].stack;
+                const stackB = mbtiProfiles[typeB].stack;
+                let score = 48;
+                const reasons = [];
+                if (stackA[0] === stackB[1] || stackA[1] === stackB[0]) { score += 20; reasons.push('ฟังก์ชันหลักและรองเสริมกัน'); }
+                if (stackA[0] === stackB[0]) { score += 12; reasons.push('มีฟังก์ชันหลักเหมือนกัน'); }
+                if (stackA[1] === stackB[1]) { score += 8; reasons.push('มีตัวช่วยตัดสินใจคล้ายกัน'); }
+                if (typeA[1] === typeB[1]) { score += 10; reasons.push('มองข้อมูลในระดับเดียวกัน'); }
+                if (typeA[2] === typeB[2]) { score += 6; reasons.push('เกณฑ์ตัดสินใจสอดคล้องกัน'); }
+                score = Math.min(91, Math.max(35, score));
+
+                let levelLabel = 'เข้ากันได้ปานกลาง';
+                let pillClass = 'pill-med';
+                if (score >= 80) { levelLabel = 'เข้ากันได้ดีมาก'; pillClass = 'pill-high'; }
+                else if (score < 55) { levelLabel = 'ต้องปรับตัวกันสูง'; pillClass = 'pill-low'; }
+                return { score, levelLabel, pillClass, isGolden: false, detailText: reasons.join(' • ') || 'ต้องทำความเข้าใจกันเพิ่มเติม' };
+            }
+
+            function buildCompatibilityCardsHTML(baseType, filterValue) {
+                const items = TYPE_ORDER
+                    .filter((t) => t !== baseType)
+                    .map((t) => ({ type: t, name: mbtiProfiles[t].name, ...computeCompatibility(baseType, t) }))
+                    .filter((item) => {
+                        if (filterValue === 'golden') return item.isGolden;
+                        if (filterValue === 'high') return item.score >= 80;
+                        if (filterValue === 'medium') return item.score >= 55 && item.score < 80;
+                        if (filterValue === 'low') return item.score < 55;
+                        return true;
+                    })
+                    .sort((a, b) => b.score - a.score);
+
+                if (items.length === 0) {
+                    return `<p class="muted" style="font-size:13px;">ไม่มีไทป์ในตัวกรองนี้สำหรับ ${baseType}</p>`;
+                }
+
+                return items.map((item) => `
+                    <div class="compat-card">
+                        <div class="compat-top">
+                            <div>
+                                <button type="button" onclick="window.PinkApp.selectExplorerType('${item.type}', true)" style="background:none; border:none; padding:0; font-weight:800; color:var(--accent-dark); text-decoration:underline;">${item.type}</button>
+                                <span class="muted" style="font-size:12px;">${item.name}</span>
+                            </div>
+                            <span class="pill ${item.pillClass}">${item.score}% • ${item.levelLabel}</span>
+                        </div>
+                        <div class="bar-track" style="height:6px; margin-bottom:6px;"><div class="bar-fill" style="width:${item.score}%;"></div></div>
+                        <div style="font-size:12px; color:#475569;">${item.detailText}</div>
+                    </div>`).join('');
+            }
+
+            function renderExplorer() {
+                const p = mbtiProfiles[selectedExplorerType];
+                const goldenList = GOLDEN_PAIRS[selectedExplorerType] || [];
+
+                document.querySelectorAll('.type-btn').forEach((btn) => {
+                    btn.classList.toggle('active', btn.getAttribute('data-type') === selectedExplorerType);
+                });
+
+                document.getElementById('exp-code').textContent = selectedExplorerType;
+                document.getElementById('exp-name').textContent = p.name;
+
+                document.getElementById('exp-stack-links').innerHTML =
+                    `<span style="font-size:12px; font-weight:700; color:var(--nav-text); margin-right:4px;">ฟังก์ชันหลัก:</span>` +
+                    p.stack.map((fn) => `<button type="button" class="fn-link-chip" onclick="window.PinkApp.jumpToTheoryElement('fn-${fn}')">${fn}</button>`).join(' → ');
+
+                document.getElementById('exp-golden-buttons').innerHTML = goldenList.map((gp) => `
+                    <button type="button" class="gp-chip" onclick="window.PinkApp.selectExplorerType('${gp}', true)">${gp} • ${mbtiProfiles[gp].name.split(' ')[0]}</button>
+                `).join('');
+
+                document.getElementById('exp-long-desc').textContent = p.desc;
+                document.getElementById('exp-series-role').textContent = p.seriesRole;
+                document.getElementById('exp-careers').textContent = p.careers;
+                document.getElementById('exp-strengths').textContent = p.strengths;
+                document.getElementById('exp-caution').textContent = p.caution;
+
+                const filterVal = document.getElementById('exp-compat-filter').value;
+                document.getElementById('exp-compatibility-list').innerHTML = buildCompatibilityCardsHTML(selectedExplorerType, filterVal);
+            }
+
+            function getRequestedQuestionCount() {
+                const selectEl = document.getElementById('mbti-count-select');
+                if (selectEl.value === 'custom') {
+                    const val = parseInt(document.getElementById('mbti-custom-count').value, 10);
+                    if (Number.isNaN(val)) return 10;
+                    return Math.min(100, Math.max(1, val));
+                }
+                return parseInt(selectEl.value, 10);
+            }
+
+            function updateMbtiStatusText() {
+                const modeLabel = currentAnswerMode === 'scale' ? 'โหมดให้คะแนน 1-5' : 'โหมดสถานการณ์';
+                document.getElementById('mbti-status-text').textContent = `กำลังแสดง: ${activeMbtiQuestions.length} ข้อ • ${modeLabel} • คลัง ${QUESTION_BANK.length} ข้อไม่ซ้ำ`;
+            }
+
+            function renderMbtiQuestions() {
+                const container = document.getElementById('mbti-questions-container');
+                container.innerHTML = activeMbtiQuestions.map((q, idx) => {
+                    const fieldName = `mbti_q_${idx}`;
+                    if (currentAnswerMode === 'scale') {
+                        let radios = '';
+                        for (let i = 1; i <= 5; i++) {
+                            radios += `<label class="radio-item"><input type="radio" name="${fieldName}" value="${i}" required><span>${i}</span></label>`;
+                        }
+                        return `<div class="q-card"><div class="q-text">${idx + 1}. ${q.scale}</div><div class="scale-row"><span class="scale-hint">ไม่ตรงเลย</span><div class="radios">${radios}</div><span class="scale-hint">ตรงมาก</span></div></div>`;
+                    }
+                    const optionsHTML = q.options.map((opt, optIdx) => `<label class="opt-card"><input type="radio" name="${fieldName}" value="${opt.score}" ${optIdx === 0 ? 'required' : ''}><span>${opt.label}</span></label>`).join('');
+                    return `<div class="q-card"><div class="q-text">${idx + 1}. สถานการณ์: ${q.scenario}</div><div class="opt-grid">${optionsHTML}</div></div>`;
+                }).join('');
+            }
+
+            function rebuildMbtiTest() {
+                const count = getRequestedQuestionCount();
+                if (document.getElementById('mbti-count-select').value === 'custom') {
+                    document.getElementById('mbti-custom-count').value = count;
+                }
+                activeMbtiQuestions = buildUniqueRandomQuestions(count);
+                renderMbtiQuestions();
+                updateMbtiStatusText();
+                document.getElementById('mbti-result').classList.add('hidden');
+            }
+
+            function onCountSelectChange() {
+                const val = document.getElementById('mbti-count-select').value;
+                document.getElementById('mbti-custom-count').classList.toggle('hidden', val !== 'custom');
+                rebuildMbtiTest();
+            }
+
+            function setAnswerMode(mode) {
+                currentAnswerMode = mode;
+                document.getElementById('mode-btn-scale').classList.toggle('active', mode === 'scale');
+                document.getElementById('mode-btn-scenario').classList.toggle('active', mode === 'scenario');
+                renderMbtiQuestions();
+                updateMbtiStatusText();
+            }
+
+            function computeTypeFitScores(avgScores) {
+                const maxRaw = (5 * 2.0) + (5 * 1.3) + (5 * 0.5) + (5 * 0.25);
+                const minRaw = (1 * 2.0) + (1 * 1.3) + (1 * 0.5) + (1 * 0.25);
+                return TYPE_ORDER.map((type) => {
+                    const profile = mbtiProfiles[type];
+                    const rawMatch =
+                        (avgScores[profile.stack[0]] * 2.0) +
+                        (avgScores[profile.stack[1]] * 1.3) +
+                        (avgScores[profile.stack[2]] * 0.5) +
+                        (avgScores[profile.stack[3]] * 0.25);
+                    const pct = Math.round(
+                        Math.min(99, Math.max(15, ((rawMatch - minRaw) / (maxRaw - minRaw)) * 100))
+                    );
+                    return { type, name: profile.name, stack: profile.stack, rawMatch, pct };
+                }).sort((a, b) => b.rawMatch - a.rawMatch);
+            }
+
+            function submitTest(e) {
+                e.preventDefault();
+                const rawScores = { Ni: 0, Ne: 0, Si: 0, Se: 0, Ti: 0, Te: 0, Fi: 0, Fe: 0 };
+                const counts = { Ni: 0, Ne: 0, Si: 0, Se: 0, Ti: 0, Te: 0, Fi: 0, Fe: 0 };
+                activeMbtiQuestions.forEach((q, idx) => {
+                    const selected = document.querySelector(`input[name="mbti_q_${idx}"]:checked`);
+                    rawScores[q.func] += selected ? parseInt(selected.value, 10) : 3;
+                    counts[q.func] += 1;
+                });
+                const avgScores = {};
+                ALL_FUNCTIONS.forEach((fn) => { avgScores[fn] = counts[fn] > 0 ? rawScores[fn] / counts[fn] : 2.5; });
+
+                const rankedTypes = computeTypeFitScores(avgScores);
+                const topOne = rankedTypes[0];
+                const runnerUps = rankedTypes.slice(1, 3);
+                const bestType = topOne.type;
+
+                const p = mbtiProfiles[bestType];
+                document.getElementById('mbti-type-code').textContent = bestType;
+                document.getElementById('mbti-type-name').textContent = `${p.name} (โอกาสความสอดคล้อง ${topOne.pct}%)`;
+                document.getElementById('mbti-type-stack').textContent = `ฟังก์ชันหลัก: ${p.stack.join(' → ')}`;
+
+                document.getElementById('mbti-runner-ups').innerHTML = runnerUps.map((cand, idx) => {
+                    const rankLabel = idx === 0 ? 'โอกาสอันดับ 2 (ตัวเลือกสำรองที่ 1)' : 'โอกาสอันดับ 3 (ตัวเลือกสำรองที่ 2)';
+                    return `
+                        <div class="candidate-card">
+                            <span class="candidate-rank">${rankLabel}</span>
+                            <div class="compat-top">
+                                <div>
+                                    <button type="button" onclick="window.PinkApp.selectExplorerType('${cand.type}', true)" style="background:none; border:none; padding:0; font-weight:800; color:var(--accent-dark); font-size:16px; text-decoration:underline;">${cand.type}</button>
+                                    <span class="muted" style="font-size:12px;">${cand.name}</span>
+                                </div>
+                                <span class="pill ${cand.pct >= 75 ? 'pill-high' : 'pill-med'}">${cand.pct}%</span>
+                            </div>
+                            <div class="bar-track" style="height:6px; margin-bottom:6px;"><div class="bar-fill" style="width:${cand.pct}%;"></div></div>
+                            <div style="font-size:12px; color:#475569;">Stack: ${cand.stack.join(' → ')}</div>
+                        </div>`;
+                }).join('');
+
+                document.getElementById('mbti-type-desc').textContent = p.desc;
+                document.getElementById('mbti-type-series').textContent = p.seriesRole;
+                document.getElementById('mbti-type-careers').textContent = p.careers;
+                document.getElementById('mbti-type-strengths').textContent = p.strengths;
+                document.getElementById('mbti-type-caution').textContent = p.caution;
+
+                const sortedFuncs = Object.entries(avgScores).sort((a, b) => b[1] - a[1]);
+                document.getElementById('mbti-function-bars').innerHTML = sortedFuncs.map(([func, avg]) => {
+                    const pct = Math.min(100, Math.max(0, (avg / 5) * 100));
+                    return `<div class="bar-row"><span class="bar-fn">${func}</span><div class="bar-track"><div class="bar-fill" style="width:${pct.toFixed(0)}%;"></div></div><span class="bar-val">${avg.toFixed(1)}/5.0</span></div>`;
+                }).join('');
+
+                document.getElementById('test-compatibility-list').innerHTML = buildCompatibilityCardsHTML(bestType, 'all');
+                const resBox = document.getElementById('mbti-result');
+                resBox.classList.remove('hidden');
+                resBox.scrollIntoView({ behavior: 'smooth' });
+            }
+
+            function init() {
+                let savedTheme = 'pink';
+                try {
+                    const stored = localStorage.getItem('pinktype_theme');
+                    if (stored && THEME_LABELS[stored]) savedTheme = stored;
+                } catch (err) {}
+                applyTheme(savedTheme);
+                document.getElementById('theme-welcome-modal').classList.remove('hidden');
+
+                const pickerGrid = document.getElementById('type-picker-grid');
+                pickerGrid.innerHTML = TYPE_ORDER.map((t) => `
+                    <button type="button" class="type-btn ${t === selectedExplorerType ? 'active' : ''}" data-type="${t}" onclick="window.PinkApp.selectExplorerType('${t}', false)">${t}</button>
+                `).join('');
+
+                document.getElementById('letters-jump-bar').innerHTML = LETTERS_GUIDE.map((item) =>
+                    `<button type="button" class="jump-btn" onclick="window.PinkApp.jumpToTheoryElement('${item.id}')">${item.code}</button>`
+                ).join('');
+                document.getElementById('letters-detail-container').innerHTML = LETTERS_GUIDE.map((item) => `
+                    <div class="guide-card" id="${item.id}">
+                        <span class="guide-tag">${item.code}</span>
+                        <h3>${item.title}</h3>
+                        <p style="font-size:14px; color:#334155; margin:0;">${item.detail}</p>
+                    </div>`).join('');
+
+                document.getElementById('functions-jump-bar').innerHTML = FUNCTIONS_GUIDE.map((item) =>
+                    `<button type="button" class="jump-btn" onclick="window.PinkApp.jumpToTheoryElement('${item.id}')">${item.code}</button>`
+                ).join('');
+                document.getElementById('functions-detail-container').innerHTML = FUNCTIONS_GUIDE.map((item) => `
+                    <div class="guide-card" id="${item.id}">
+                        <span class="guide-tag">${item.code}</span>
+                        <h3>${item.name}</h3>
+                        <p style="font-size:14px; color:#334155; margin:0;">${item.detail}</p>
+                    </div>`).join('');
+
+                const hashMatch = window.location.hash.match(/type=([A-Za-z]{4})/);
+                const queryMatch = new URLSearchParams(window.location.search).get('type');
+                const initialType = (hashMatch ? hashMatch[1] : queryMatch || '').toUpperCase();
+                if (mbtiProfiles[initialType]) {
+                    selectedExplorerType = initialType;
+                }
+
+                renderExplorer();
+                rebuildMbtiTest();
+            }
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', init);
+            } else {
+                init();
+            }
+
+            return {
+                previewTheme,
+                confirmThemeAndEnter,
+                openThemeModal,
+                switchTab,
+                jumpToTheoryElement,
+                selectExplorerType,
+                renderExplorer,
+                setAnswerMode,
+                onCountSelectChange,
+                rebuildMbtiTest,
+                submitTest
+            };
+        })();
+    </script>
+</body>
+</html>
